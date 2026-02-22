@@ -1,0 +1,1201 @@
+house_id,area_sqft,bedrooms,bathrooms,floors,year_built,property_age,location,property_type,condition,garage,furnishing_status,distance_to_center_km,nearby_schools,nearby_hospitals,crime_rate,green_area_nearby,price
+1,2052.0,1,1,2,1995,29.0,Waterfront,Condo,Good,No,Furnished,4.8,0,2,4.6,1,544760
+2,2620.0,3,2,3,2018,6.0,City Center,Condo,Good,Yes,Unfurnished,29.3,1,3,7.4,1,635737
+3,3585.0,1,1,1,1985,39.0,Rural,Condo,Fair,Yes,Semi-Furnished,18.3,5,1,5.6,0,324934
+4,4004.0,1,1,1,1977,47.0,City Center,Bungalow,Fair,No,Furnished,22.2,2,1,8.2,0,662587
+5,656.0,3,3,3,1993,31.0,City Center,Bungalow,Fair,Yes,Unfurnished,3.8,4,1,7.4,0,186532
+6,1234.0,5,4,2,1982,42.0,Suburbs,Villa,Excellent,No,Semi-Furnished,25.9,3,1,4.3,1,449840
+7,3776.0,5,5,3,1998,26.0,Rural,Apartment,Good,No,Unfurnished,25.3,2,2,4.0,1,397901
+8,654.0,3,2,1,2001,23.0,Rural,Condo,Good,Yes,Furnished,19.8,1,3,3.3,0,80041
+9,1496.0,4,3,1,1993,31.0,Rural,Villa,Excellent,Yes,Furnished,15.3,0,3,6.2,0,331428
+10,2794.0,1,1,1,1985,39.0,City Center,Apartment,Good,Yes,Semi-Furnished,21.8,5,0,9.7,0,509466
+11,3405.0,1,1,3,1980,44.0,Waterfront,Townhouse,Fair,Yes,Unfurnished,0.7,2,3,2.8,0,929215
+12,1677.0,3,3,1,2001,23.0,Rural,Bungalow,Excellent,No,Semi-Furnished,18.0,4,0,1.9,0,221081
+13,653.0,3,2,2,1975,49.0,Uptown,Apartment,Good,No,Furnished,25.5,5,1,2.1,1,133533
+14,4687.0,4,3,3,2004,20.0,City Center,Townhouse,Excellent,No,Furnished,11.0,1,2,8.0,1,1460675
+15,2216.0,6,6,3,2002,22.0,Suburbs,Apartment,Excellent,No,Unfurnished,3.7,5,2,4.2,1,522571
+16,3702.0,5,4,1,1987,37.0,Waterfront,Bungalow,Excellent,Yes,Unfurnished,12.9,5,1,3.0,1,1310265
+17,3357.0,2,2,1,2006,18.0,Uptown,Bungalow,Poor,No,Unfurnished,21.9,0,0,4.2,1,411140
+18,1286.0,6,6,2,1982,42.0,Uptown,Villa,Fair,No,Semi-Furnished,3.7,3,1,6.8,1,520386
+19,4868.0,5,4,3,1979,45.0,Suburbs,Condo,Poor,No,Unfurnished,6.6,1,2,5.9,1,558556
+20,4772.0,1,1,1,2006,18.0,Waterfront,Apartment,Good,No,Unfurnished,4.9,0,2,7.7,0,1150807
+21,4267.0,6,5,2,1995,29.0,City Center,Apartment,Excellent,Yes,Furnished,24.0,3,3,4.1,0,1326847
+22,3378.0,3,2,1,2015,9.0,Downtown,Townhouse,Good,No,Furnished,2.4,0,0,5.1,0,869313
+23,1142.0,4,4,3,1986,38.0,Waterfront,Bungalow,Good,Yes,Unfurnished,20.8,3,3,1.9,1,386774
+24,1165.0,5,5,1,1970,54.0,Suburbs,Apartment,Fair,Yes,Unfurnished,11.3,3,2,1.7,1,198982
+25,3926.0,4,4,3,1994,30.0,Uptown,Bungalow,Excellent,Yes,Furnished,22.8,3,2,5.2,0,963439
+26,4283.0,5,4,1,2003,21.0,City Center,Apartment,Good,No,Unfurnished,28.9,0,3,3.7,1,1017095
+27,4201.0,6,6,3,2008,16.0,Waterfront,Villa,Excellent,No,Semi-Furnished,3.9,5,3,6.5,1,2428083
+28,1569.0,1,1,2,1979,45.0,Downtown,Condo,Good,No,Semi-Furnished,9.8,3,2,1.4,0,324690
+29,2849.0,2,1,3,1989,35.0,Downtown,Apartment,Fair,No,Semi-Furnished,24.4,5,3,2.1,0,454831
+30,1712.0,4,3,2,1976,48.0,Rural,Bungalow,Good,Yes,Unfurnished,8.4,1,3,8.8,0,195905
+31,1652.0,4,4,3,1985,39.0,Rural,Villa,Good,No,Furnished,6.8,4,0,6.1,0,305620
+32,3011.0,2,1,2,2006,18.0,Suburbs,Apartment,Good,Yes,Unfurnished,24.8,5,2,7.4,1,373376
+33,643.0,4,3,1,1998,26.0,Waterfront,Townhouse,Good,Yes,Unfurnished,29.6,4,1,8.6,1,194689
+34,2989.0,4,3,3,1981,43.0,Waterfront,Condo,Fair,Yes,Furnished,16.9,3,0,5.2,1,769422
+35,3728.0,5,4,1,1986,38.0,Uptown,Apartment,Fair,No,Furnished,8.7,4,1,7.8,1,577868
+36,3705.0,5,4,2,2017,7.0,Uptown,Villa,Poor,No,Furnished,12.3,4,3,5.7,1,969727
+37,4743.0,2,1,3,1989,35.0,Uptown,Townhouse,Fair,Yes,Semi-Furnished,5.5,3,3,3.0,1,945143
+38,3642.0,1,1,3,1995,29.0,Rural,Villa,Good,Yes,Unfurnished,23.0,5,1,4.0,1,536260
+39,3804.0,6,5,1,2017,7.0,Waterfront,Villa,Good,No,Furnished,23.3,3,3,5.4,1,1857175
+40,1857.0,6,5,3,1988,36.0,Waterfront,Townhouse,Good,Yes,Unfurnished,26.3,1,3,3.9,1,754072
+41,3213.0,4,3,3,2016,8.0,Downtown,Villa,Good,No,Semi-Furnished,1.3,2,0,4.0,0,1257352
+42,4685.0,1,1,1,1981,43.0,Rural,Townhouse,Fair,No,Semi-Furnished,17.1,0,1,4.0,1,418944
+43,1857.0,2,1,3,1990,34.0,City Center,Apartment,Excellent,Yes,Furnished,6.8,3,0,2.1,0,561212
+44,4794.0,2,2,1,2011,13.0,Rural,Townhouse,Poor,Yes,Furnished,10.6,3,1,1.8,1,437352
+45,,5,5,1,2003,,City Center,Townhouse,Good,No,Unfurnished,,4,0,,1,1196457
+46,800.0,4,3,1,1976,48.0,Downtown,Condo,Good,No,Furnished,6.2,1,2,2.0,0,216763
+47,1223.0,3,2,1,2014,10.0,Suburbs,Townhouse,Good,Yes,Unfurnished,19.3,4,2,4.1,1,240944
+48,3510.0,2,1,1,2004,20.0,Waterfront,Townhouse,Fair,No,Furnished,19.8,5,1,6.3,0,821624
+49,567.0,4,4,2,1984,40.0,Downtown,Apartment,Good,Yes,Unfurnished,28.6,3,2,2.7,0,165361
+50,,1,1,2,1970,,Waterfront,Condo,Good,Yes,Unfurnished,,3,0,,0,1096558
+51,4493.0,5,5,1,1995,29.0,Uptown,Bungalow,Excellent,No,Unfurnished,24.2,4,1,8.3,1,1111261
+52,3006.0,6,5,2,2004,20.0,Suburbs,Apartment,Good,No,Unfurnished,16.2,3,2,5.7,1,500063
+53,2037.0,1,1,2,1994,30.0,Suburbs,Apartment,Excellent,Yes,Semi-Furnished,6.0,5,2,7.5,1,348289
+54,897.0,2,1,3,2011,13.0,Downtown,Bungalow,Fair,No,Unfurnished,13.1,2,1,4.3,1,164040
+55,3857.0,2,1,1,1984,40.0,Suburbs,Townhouse,Good,Yes,Furnished,16.7,0,2,1.3,0,618325
+56,1663.0,1,1,2,1991,33.0,City Center,Villa,Good,Yes,Semi-Furnished,20.5,0,2,9.1,0,483041
+57,1055.0,2,1,3,1975,49.0,Suburbs,Condo,Excellent,Yes,Semi-Furnished,18.4,0,1,2.2,0,177820
+58,4161.0,4,4,3,2021,3.0,Waterfront,Villa,Excellent,No,Unfurnished,12.1,2,2,9.5,1,2115920
+59,,2,2,1,1984,,Waterfront,Bungalow,Fair,Yes,Semi-Furnished,,3,2,,1,513059
+60,3441.0,5,4,1,1993,31.0,Waterfront,Apartment,Excellent,Yes,Unfurnished,5.5,4,2,3.8,0,1150808
+61,3157.0,4,4,3,1990,34.0,Waterfront,Apartment,Excellent,Yes,Furnished,21.0,1,2,5.5,0,1002776
+62,3295.0,3,3,1,1976,48.0,City Center,Condo,Excellent,No,Unfurnished,19.5,3,3,5.5,0,924191
+63,2829.0,2,2,1,1998,26.0,Rural,Apartment,Poor,No,Semi-Furnished,20.8,2,1,1.2,1,183115
+64,2459.0,2,2,3,2001,23.0,Uptown,Apartment,Fair,No,Furnished,11.5,5,3,4.2,0,373232
+65,2101.0,5,4,3,2001,23.0,Downtown,Condo,Good,Yes,Unfurnished,8.2,2,3,7.7,0,555199
+66,3293.0,5,4,1,2022,2.0,Waterfront,Condo,Good,No,Furnished,22.9,0,0,5.6,0,1009061
+67,1980.0,6,6,2,1974,50.0,Suburbs,Bungalow,Good,Yes,Furnished,23.3,3,3,3.2,1,382165
+68,1602.0,1,1,1,1973,51.0,Waterfront,Apartment,Fair,No,Semi-Furnished,13.9,0,3,4.0,1,263277
+69,3776.0,1,1,2,1991,33.0,Suburbs,Apartment,Good,No,Furnished,18.6,1,0,8.8,1,489526
+70,1799.0,1,1,3,1987,37.0,Uptown,Bungalow,Excellent,Yes,Semi-Furnished,11.5,5,2,5.7,1,426099
+71,4379.0,5,4,2,2004,20.0,Uptown,Townhouse,Excellent,No,Furnished,21.2,0,2,5.8,1,1265690
+72,2035.0,1,1,3,1986,38.0,Uptown,Townhouse,Excellent,Yes,Unfurnished,25.2,1,3,9.7,1,466805
+73,577.0,1,1,1,2019,5.0,Suburbs,Townhouse,Good,Yes,Furnished,20.8,2,0,3.9,0,77219
+74,3331.0,3,2,1,2019,5.0,Waterfront,Bungalow,Fair,Yes,Unfurnished,15.6,0,2,5.3,1,759881
+75,3910.0,1,1,3,1993,31.0,Uptown,Apartment,Good,Yes,Unfurnished,14.0,0,0,8.3,1,723798
+76,3221.0,2,1,3,1971,53.0,City Center,Bungalow,Excellent,Yes,Furnished,19.4,4,1,7.8,0,918894
+77,4127.0,6,6,3,1982,42.0,Suburbs,Bungalow,Excellent,No,Unfurnished,20.6,5,1,3.4,1,816805
+78,2032.0,5,5,1,1984,40.0,Suburbs,Townhouse,Poor,Yes,Furnished,17.0,5,1,2.4,0,307927
+79,737.0,4,3,1,1974,50.0,Waterfront,Villa,Good,No,Furnished,18.9,2,1,7.3,0,317171
+80,2496.0,6,6,2,1972,52.0,Suburbs,Apartment,Fair,Yes,Unfurnished,3.3,4,3,3.3,0,416614
+81,3927.0,3,2,3,2006,18.0,Suburbs,Townhouse,Good,Yes,Unfurnished,28.6,1,1,9.3,0,645265
+82,777.0,5,5,2,2006,18.0,Uptown,Villa,Good,No,Semi-Furnished,23.8,1,1,2.2,1,342821
+83,3589.0,5,5,1,2006,18.0,Waterfront,Villa,Excellent,Yes,Unfurnished,11.5,2,0,3.9,1,2013968
+84,1023.0,2,1,2,1972,52.0,Uptown,Condo,Excellent,Yes,Semi-Furnished,17.1,5,2,1.5,1,307201
+85,4775.0,6,5,2,2004,20.0,Uptown,Apartment,Good,No,Unfurnished,1.9,1,0,7.3,1,903683
+86,4718.0,6,5,1,2021,3.0,Waterfront,Villa,Fair,Yes,Furnished,1.7,2,3,9.0,0,1886170
+87,3622.0,1,1,1,1992,32.0,Downtown,Townhouse,Good,Yes,Unfurnished,7.9,1,1,6.7,1,920408
+88,2297.0,2,2,3,1997,27.0,Uptown,Condo,Good,Yes,Furnished,20.8,3,2,9.4,1,426634
+89,2631.0,1,1,2,1999,25.0,City Center,Apartment,Excellent,No,Furnished,25.6,0,2,2.2,0,530024
+90,1315.0,1,1,1,1987,37.0,City Center,Bungalow,Poor,No,Furnished,17.0,5,1,1.8,1,175108
+91,3194.0,5,5,1,2021,3.0,Suburbs,Townhouse,Fair,No,Semi-Furnished,16.2,3,1,8.5,1,492212
+92,942.0,6,6,2,2005,19.0,City Center,Villa,Good,No,Unfurnished,12.4,2,3,8.7,1,512534
+93,3640.0,1,1,1,2002,22.0,Suburbs,Villa,Poor,Yes,Furnished,5.3,2,3,8.5,0,592427
+94,642.0,3,3,3,1995,29.0,Downtown,Townhouse,Good,Yes,Furnished,4.0,3,1,8.2,0,227854
+95,4787.0,3,3,3,2017,7.0,Waterfront,Villa,Good,No,Semi-Furnished,22.9,0,1,4.3,1,1793392
+96,1910.0,6,5,2,2009,15.0,Waterfront,Condo,Fair,Yes,Unfurnished,27.9,0,1,3.0,1,522633
+97,4973.0,3,3,3,1986,38.0,Waterfront,Apartment,Fair,Yes,Unfurnished,14.0,4,1,9.4,0,1125084
+98,1034.0,5,5,1,2009,15.0,City Center,Condo,Good,Yes,Semi-Furnished,20.0,1,2,3.8,1,380277
+99,2216.0,2,2,1,1976,48.0,Downtown,Villa,Excellent,Yes,Semi-Furnished,27.5,4,3,4.6,0,837197
+100,3864.0,4,3,1,1977,47.0,City Center,Bungalow,Good,No,Unfurnished,3.2,0,1,7.3,0,978274
+101,1532.0,1,1,1,2022,2.0,City Center,Apartment,Poor,Yes,Semi-Furnished,23.2,3,1,3.6,1,213753
+102,,4,4,2,2000,,Downtown,Apartment,Excellent,Yes,Unfurnished,,1,2,,1,976095
+103,1910.0,2,1,3,1981,43.0,Downtown,Townhouse,Good,Yes,Unfurnished,18.2,3,0,1.6,0,468985
+104,1672.0,2,2,3,2017,7.0,Downtown,Townhouse,Good,No,Furnished,9.1,4,1,8.1,0,374599
+105,1388.0,5,4,1,2000,24.0,Downtown,Bungalow,Good,Yes,Furnished,20.7,2,2,6.4,1,331175
+106,3838.0,3,3,2,2013,11.0,Waterfront,Apartment,Good,Yes,Unfurnished,23.9,3,2,6.2,1,1100648
+107,2141.0,3,2,1,1988,36.0,Rural,Bungalow,Poor,No,Unfurnished,3.8,4,0,5.1,0,156766
+108,971.0,2,1,1,1979,45.0,Rural,Townhouse,Excellent,No,Unfurnished,16.2,4,3,3.5,0,124241
+109,3440.0,5,4,2,2008,16.0,Downtown,Townhouse,Excellent,Yes,Unfurnished,3.5,4,3,5.2,1,1151677
+110,,5,5,2,1981,,Rural,Apartment,Excellent,Yes,Unfurnished,,2,3,,1,162965
+111,4097.0,6,6,1,1989,35.0,Rural,Condo,Fair,Yes,Unfurnished,15.5,2,1,6.3,0,415001
+112,3325.0,1,1,3,2006,18.0,Downtown,Villa,Good,Yes,Semi-Furnished,24.3,2,3,3.5,1,1081190
+113,4223.0,3,2,1,2017,7.0,Rural,Townhouse,Good,Yes,Unfurnished,11.4,1,1,1.7,0,549271
+114,863.0,2,1,3,2010,14.0,City Center,Townhouse,Fair,Yes,Semi-Furnished,4.2,2,1,2.3,1,276661
+115,2666.0,6,6,3,1976,48.0,Suburbs,Condo,Fair,Yes,Semi-Furnished,1.7,2,2,7.3,1,423877
+116,3809.0,4,3,2,2021,3.0,Suburbs,Condo,Fair,Yes,Unfurnished,8.8,2,3,1.2,1,551197
+117,1045.0,3,3,2,1983,41.0,Downtown,Bungalow,Poor,No,Unfurnished,7.7,3,3,8.7,0,149272
+118,3740.0,1,1,1,1980,44.0,Waterfront,Bungalow,Good,No,Semi-Furnished,17.0,2,3,7.2,1,871304
+119,2436.0,5,5,3,1976,48.0,Downtown,Villa,Fair,No,Semi-Furnished,1.1,1,1,7.9,1,730027
+120,1462.0,2,2,3,1998,26.0,Waterfront,Villa,Good,Yes,Unfurnished,15.9,4,1,8.5,1,637348
+121,3505.0,3,2,1,1979,45.0,Suburbs,Apartment,Fair,Yes,Unfurnished,12.1,3,3,2.1,1,439126
+122,4306.0,4,3,1,1998,26.0,Downtown,Bungalow,Fair,No,Semi-Furnished,17.5,0,1,8.4,0,775677
+123,1382.0,1,1,1,1978,46.0,Uptown,Townhouse,Fair,Yes,Semi-Furnished,21.2,2,1,5.5,1,198480
+124,4340.0,1,1,2,2005,19.0,City Center,Bungalow,Good,Yes,Semi-Furnished,19.2,4,0,9.0,1,905440
+125,1370.0,6,5,1,2017,7.0,Rural,Townhouse,Excellent,Yes,Furnished,29.5,4,0,9.0,1,272476
+126,3485.0,3,3,1,1979,45.0,Waterfront,Condo,Good,No,Semi-Furnished,4.6,3,3,1.2,1,967941
+127,1365.0,4,4,3,1988,36.0,Uptown,Bungalow,Poor,No,Furnished,13.2,0,3,4.4,1,245677
+128,4809.0,1,1,1,2000,24.0,Rural,Condo,Poor,Yes,Unfurnished,13.0,5,0,5.7,0,334422
+129,3703.0,2,2,3,1986,38.0,Rural,Villa,Excellent,Yes,Unfurnished,12.8,1,1,7.1,1,681005
+130,3397.0,1,1,3,1978,46.0,Downtown,Villa,Excellent,No,Semi-Furnished,20.1,5,1,3.6,1,1294582
+131,2744.0,4,4,2,2014,10.0,Rural,Apartment,Excellent,Yes,Unfurnished,14.9,4,2,3.3,1,386519
+132,518.0,5,4,1,2002,22.0,City Center,Bungalow,Fair,No,Unfurnished,15.8,5,3,4.4,1,213201
+133,1141.0,5,4,1,2003,21.0,Uptown,Condo,Fair,No,Unfurnished,13.3,4,3,5.5,1,244173
+134,3583.0,6,5,3,2014,10.0,Rural,Townhouse,Excellent,No,Unfurnished,29.8,5,3,9.6,0,563927
+135,829.0,3,2,2,1993,31.0,Downtown,Villa,Good,Yes,Furnished,27.9,4,2,7.9,0,243982
+136,1365.0,4,4,2,1978,46.0,City Center,Villa,Fair,Yes,Furnished,9.6,4,2,4.9,0,519120
+137,1273.0,6,6,1,1976,48.0,Suburbs,Townhouse,Fair,Yes,Semi-Furnished,3.8,3,1,1.5,1,332819
+138,4987.0,1,1,3,1985,39.0,Uptown,Condo,Good,No,Semi-Furnished,25.3,0,0,2.5,0,928534
+139,2854.0,1,1,1,1988,36.0,Rural,Condo,Good,No,Semi-Furnished,29.9,4,0,5.1,0,258116
+140,3838.0,5,4,1,2008,16.0,Downtown,Bungalow,Good,Yes,Unfurnished,9.1,1,0,8.3,1,885892
+141,4018.0,6,5,1,1975,49.0,Suburbs,Bungalow,Good,Yes,Unfurnished,11.1,1,1,4.4,1,604407
+142,3442.0,5,4,1,2019,5.0,Suburbs,Apartment,Good,No,Furnished,28.3,2,0,5.8,1,472535
+143,3067.0,2,1,3,2020,4.0,Waterfront,Villa,Good,No,Furnished,21.5,4,2,9.0,1,1200236
+144,2174.0,5,4,2,1980,44.0,City Center,Bungalow,Fair,No,Semi-Furnished,9.2,4,2,9.2,1,506470
+145,3183.0,2,1,1,1981,43.0,Rural,Condo,Good,Yes,Furnished,17.6,4,3,2.9,0,354547
+146,3880.0,1,1,1,2011,13.0,Downtown,Townhouse,Fair,Yes,Furnished,28.4,5,0,1.4,1,720748
+147,1239.0,6,6,1,1982,42.0,Waterfront,Condo,Excellent,No,Furnished,24.4,4,2,3.7,0,522689
+148,2045.0,2,2,1,1981,43.0,City Center,Villa,Good,No,Furnished,22.4,4,3,7.3,1,694383
+149,2759.0,6,6,2,1990,34.0,Waterfront,Condo,Excellent,Yes,Furnished,22.2,1,0,9.6,1,1040588
+150,1635.0,6,5,2,1979,45.0,Uptown,Apartment,Excellent,Yes,Semi-Furnished,5.8,0,0,1.7,1,462406
+151,1373.0,2,2,2,1989,35.0,City Center,Villa,Fair,Yes,Semi-Furnished,24.8,0,2,1.3,1,408047
+152,2800.0,3,2,2,2019,5.0,City Center,Townhouse,Poor,Yes,Furnished,8.6,2,3,9.0,0,553390
+153,1251.0,5,5,1,2005,19.0,Rural,Apartment,Excellent,Yes,Semi-Furnished,27.9,1,3,7.7,1,175952
+154,1353.0,2,1,3,1997,27.0,City Center,Villa,Good,No,Unfurnished,11.3,4,2,9.9,0,463473
+155,4232.0,1,1,2,1993,31.0,Waterfront,Townhouse,Fair,Yes,Furnished,25.8,0,2,4.6,1,947766
+156,2783.0,6,6,2,1974,50.0,City Center,Apartment,Excellent,No,Unfurnished,8.4,3,2,4.7,1,895849
+157,1829.0,4,4,1,2006,18.0,Rural,Apartment,Good,Yes,Semi-Furnished,15.7,3,0,2.6,1,230644
+158,977.0,2,1,1,1981,43.0,Rural,Villa,Fair,No,Semi-Furnished,3.7,3,2,2.0,1,129551
+159,3226.0,5,4,1,2004,20.0,Uptown,Bungalow,Good,No,Unfurnished,20.0,4,2,6.2,1,658823
+160,3591.0,6,5,1,2009,15.0,Waterfront,Apartment,Excellent,Yes,Semi-Furnished,25.2,4,1,4.3,0,1109668
+161,4730.0,3,3,3,1971,53.0,Suburbs,Apartment,Good,Yes,Furnished,21.7,2,2,1.7,0,660254
+162,1769.0,1,1,3,2019,5.0,Suburbs,Townhouse,Fair,Yes,Unfurnished,15.9,2,2,9.0,1,223987
+163,4681.0,3,2,2,2010,14.0,City Center,Condo,Good,Yes,Furnished,1.8,2,0,2.8,1,1252097
+164,3103.0,4,4,3,2014,10.0,Uptown,Villa,Excellent,No,Unfurnished,28.0,5,3,7.7,1,1274393
+165,1969.0,2,1,2,2008,16.0,Downtown,Villa,Fair,No,Semi-Furnished,21.3,3,0,3.5,1,502060
+166,877.0,6,6,2,2011,13.0,City Center,Bungalow,Excellent,Yes,Unfurnished,22.5,4,1,8.3,0,382527
+167,2180.0,2,2,3,1978,46.0,Uptown,Bungalow,Fair,Yes,Unfurnished,23.9,3,2,2.1,0,338074
+168,741.0,5,5,2,1991,33.0,Waterfront,Villa,Excellent,Yes,Furnished,22.6,2,2,7.8,0,530774
+169,1419.0,2,2,1,2016,8.0,Waterfront,Bungalow,Poor,No,Semi-Furnished,13.5,4,2,1.9,1,278606
+170,569.0,1,1,2,1974,50.0,Waterfront,Townhouse,Good,Yes,Furnished,22.1,1,2,5.0,0,85755
+171,,4,3,1,1981,,Waterfront,Villa,Good,Yes,Semi-Furnished,,0,2,,0,1761231
+172,2586.0,3,2,3,1970,54.0,Waterfront,Bungalow,Excellent,No,Furnished,25.7,0,2,2.6,1,767783
+173,2507.0,4,4,3,2013,11.0,Uptown,Villa,Good,No,Unfurnished,24.2,2,1,3.6,1,849874
+174,1300.0,6,5,2,1991,33.0,Uptown,Condo,Fair,Yes,Furnished,1.7,3,2,8.8,1,350739
+175,3279.0,2,1,1,2007,17.0,Rural,Apartment,Poor,No,Semi-Furnished,11.7,1,2,9.0,1,195212
+176,1255.0,6,6,2,2020,4.0,Suburbs,Villa,Good,Yes,Semi-Furnished,1.5,4,2,1.4,1,545233
+177,2495.0,3,2,3,1988,36.0,Waterfront,Apartment,Good,Yes,Unfurnished,3.5,3,1,2.5,1,832882
+178,1821.0,6,6,2,1985,39.0,Downtown,Bungalow,Fair,No,Semi-Furnished,18.2,2,2,2.1,1,451616
+179,2830.0,5,4,2,2000,24.0,Uptown,Apartment,Fair,No,Furnished,26.3,3,1,2.6,0,457708
+180,609.0,4,3,1,2020,4.0,Downtown,Villa,Good,Yes,Unfurnished,4.0,2,0,9.7,0,316126
+181,1516.0,3,2,3,1972,52.0,Downtown,Condo,Good,Yes,Semi-Furnished,13.8,5,2,6.0,0,353325
+182,4365.0,3,2,2,1992,32.0,Downtown,Bungalow,Good,Yes,Semi-Furnished,27.4,0,3,5.2,0,879121
+183,524.0,3,2,1,2011,13.0,Rural,Villa,Good,Yes,Furnished,24.5,0,1,9.9,1,71434
+184,3338.0,1,1,2,1987,37.0,Uptown,Bungalow,Excellent,Yes,Furnished,15.8,3,0,6.0,0,702664
+185,1237.0,4,3,1,1995,29.0,Downtown,Townhouse,Good,Yes,Unfurnished,23.3,1,1,7.0,1,309282
+186,679.0,6,6,1,1982,42.0,Waterfront,Apartment,Good,Yes,Semi-Furnished,15.9,4,1,4.0,0,341831
+187,731.0,3,3,2,1987,37.0,City Center,Townhouse,Fair,No,Furnished,5.2,2,0,4.4,1,237232
+188,2417.0,4,4,3,1972,52.0,Downtown,Villa,Excellent,No,Unfurnished,4.2,4,2,6.3,1,1100731
+189,842.0,3,3,3,1992,32.0,Rural,Condo,Good,No,Semi-Furnished,6.1,0,2,1.6,1,136423
+190,3123.0,5,4,1,1972,52.0,Uptown,Bungalow,Good,Yes,Semi-Furnished,10.9,1,1,3.3,1,711232
+191,954.0,5,4,3,1994,30.0,Rural,Apartment,Good,No,Unfurnished,28.0,1,0,2.8,0,123233
+192,4884.0,5,4,1,1996,28.0,Downtown,Bungalow,Excellent,No,Unfurnished,24.1,4,2,1.1,1,1350225
+193,2776.0,2,2,3,2013,11.0,Uptown,Villa,Good,No,Furnished,13.3,0,1,5.8,0,887406
+194,1095.0,3,3,2,1996,28.0,City Center,Bungalow,Good,No,Semi-Furnished,15.0,4,3,6.0,1,282436
+195,4374.0,2,2,3,2021,3.0,Downtown,Apartment,Good,No,Semi-Furnished,8.3,3,0,4.5,1,866345
+196,4997.0,4,3,1,2008,16.0,Rural,Villa,Good,Yes,Semi-Furnished,21.3,1,3,3.4,0,858196
+197,3169.0,2,2,1,1994,30.0,Suburbs,Bungalow,Good,Yes,Unfurnished,24.2,1,3,6.9,1,416153
+198,2635.0,4,3,3,1993,31.0,Waterfront,Condo,Fair,No,Furnished,7.5,3,1,2.2,0,696950
+199,4464.0,4,4,2,1977,47.0,Rural,Villa,Good,No,Semi-Furnished,1.7,0,0,5.7,1,773845
+200,2065.0,4,3,1,1978,46.0,Uptown,Villa,Fair,No,Unfurnished,18.9,1,2,7.9,1,519954
+201,808.0,6,6,1,2015,9.0,Downtown,Condo,Good,Yes,Semi-Furnished,17.1,5,2,2.5,1,351857
+202,842.0,2,1,1,2006,18.0,Waterfront,Townhouse,Excellent,Yes,Furnished,12.4,5,1,7.8,1,312021
+203,935.0,6,6,1,1999,25.0,Downtown,Apartment,Excellent,Yes,Semi-Furnished,19.5,5,2,7.8,1,355479
+204,676.0,3,3,1,2022,2.0,Uptown,Townhouse,Good,No,Furnished,16.7,2,2,1.5,1,214497
+205,638.0,2,1,2,1988,36.0,Downtown,Bungalow,Fair,Yes,Furnished,7.9,2,3,1.2,0,150402
+206,693.0,3,2,3,2022,2.0,Suburbs,Condo,Fair,Yes,Semi-Furnished,12.2,0,3,9.8,1,113502
+207,3757.0,3,3,2,1985,39.0,Waterfront,Townhouse,Fair,Yes,Semi-Furnished,13.1,3,0,2.7,1,1001473
+208,3735.0,4,3,2,1993,31.0,Waterfront,Villa,Good,Yes,Furnished,26.5,4,3,8.4,0,1611057
+209,1442.0,2,2,1,2013,11.0,Uptown,Bungalow,Good,No,Unfurnished,28.8,0,2,6.1,0,186804
+210,4379.0,3,2,2,1990,34.0,Suburbs,Bungalow,Excellent,No,Furnished,26.8,4,0,3.4,0,735581
+211,3613.0,5,5,1,2005,19.0,Rural,Townhouse,Good,No,Semi-Furnished,21.7,0,0,2.2,1,456322
+212,3462.0,3,2,2,2009,15.0,Downtown,Townhouse,Good,Yes,Semi-Furnished,17.8,2,1,5.5,1,859922
+213,1453.0,5,5,1,2008,16.0,City Center,Condo,Excellent,No,Unfurnished,20.8,5,3,4.7,1,596696
+214,1802.0,2,2,1,2016,8.0,Downtown,Apartment,Excellent,Yes,Furnished,28.2,3,0,7.3,1,424752
+215,3881.0,6,6,2,1975,49.0,Downtown,Townhouse,Good,No,Furnished,7.9,2,2,9.1,0,1028092
+216,3380.0,2,1,2,1974,50.0,Rural,Townhouse,Fair,Yes,Furnished,16.3,3,0,8.2,0,293166
+217,2687.0,6,6,3,1983,41.0,Downtown,Villa,Poor,Yes,Semi-Furnished,20.8,4,0,3.5,0,721760
+218,1045.0,6,5,3,2022,2.0,Suburbs,Bungalow,Poor,No,Furnished,20.5,0,1,8.9,1,151257
+219,2427.0,2,1,3,2014,10.0,Suburbs,Apartment,Good,No,Unfurnished,7.9,1,2,8.5,0,334760
+220,4652.0,3,2,2,2011,13.0,Waterfront,Villa,Good,Yes,Semi-Furnished,17.8,1,2,9.4,1,1928077
+221,504.0,1,1,2,2019,5.0,Uptown,Condo,Good,No,Semi-Furnished,24.0,3,3,5.1,1,68662
+222,3981.0,3,2,1,1973,51.0,City Center,Condo,Fair,Yes,Furnished,14.5,5,2,7.9,1,780295
+223,3753.0,3,2,3,1977,47.0,Downtown,Townhouse,Excellent,Yes,Unfurnished,23.9,5,0,6.3,1,1020783
+224,1862.0,4,3,1,1993,31.0,Downtown,Townhouse,Good,Yes,Semi-Furnished,11.1,3,2,3.8,1,506367
+225,2320.0,4,4,1,1980,44.0,Rural,Condo,Fair,Yes,Semi-Furnished,28.2,2,2,9.9,0,221918
+226,3163.0,3,2,1,1986,38.0,Uptown,Townhouse,Good,Yes,Furnished,16.3,1,0,1.3,0,685628
+227,3438.0,5,4,1,2019,5.0,Suburbs,Apartment,Good,Yes,Furnished,18.1,2,1,2.5,1,546137
+228,1773.0,6,5,3,1990,34.0,City Center,Townhouse,Good,Yes,Unfurnished,1.4,4,3,9.0,1,714378
+229,3826.0,4,3,1,1995,29.0,Waterfront,Bungalow,Excellent,No,Furnished,5.5,1,3,1.5,1,1331050
+230,4159.0,3,3,2,2012,12.0,Suburbs,Townhouse,Good,Yes,Unfurnished,19.2,4,1,9.0,0,672482
+231,3445.0,1,1,2,2017,7.0,Uptown,Villa,Good,No,Semi-Furnished,12.9,0,0,7.4,1,1020669
+232,3518.0,5,4,2,2013,11.0,Waterfront,Apartment,Excellent,Yes,Unfurnished,15.5,2,3,1.3,0,1228603
+233,1631.0,2,1,3,2014,10.0,Rural,Villa,Excellent,No,Unfurnished,2.4,3,1,4.9,0,311161
+234,3136.0,3,2,1,1996,28.0,Rural,Villa,Fair,Yes,Unfurnished,25.1,1,1,7.8,0,432329
+235,3529.0,3,2,3,1985,39.0,Downtown,Bungalow,Good,Yes,Semi-Furnished,23.6,2,1,6.2,1,749354
+236,3519.0,6,6,1,1995,29.0,Uptown,Apartment,Good,Yes,Furnished,6.0,3,3,9.4,0,746898
+237,4877.0,5,5,3,2022,2.0,City Center,Apartment,Good,Yes,Semi-Furnished,19.2,0,3,8.8,0,1244526
+238,3659.0,4,4,3,2002,22.0,Waterfront,Apartment,Poor,Yes,Furnished,24.6,1,3,4.0,1,712465
+239,753.0,4,4,1,2000,24.0,Suburbs,Apartment,Good,No,Unfurnished,19.4,4,3,1.8,1,163482
+240,828.0,4,3,3,2017,7.0,Uptown,Apartment,Good,No,Unfurnished,9.7,0,2,9.5,1,209576
+241,,2,1,1,2016,,Uptown,Bungalow,Fair,No,Unfurnished,,5,1,,1,504486
+242,3330.0,5,5,2,1975,49.0,Rural,Townhouse,Fair,No,Unfurnished,6.7,3,2,1.7,1,355629
+243,3544.0,5,5,2,2013,11.0,Downtown,Villa,Excellent,Yes,Unfurnished,9.9,1,1,8.3,0,1415890
+244,1920.0,4,3,2,1977,47.0,Downtown,Apartment,Fair,Yes,Furnished,7.6,1,3,8.8,0,360761
+245,3901.0,4,3,3,1976,48.0,Waterfront,Townhouse,Good,Yes,Furnished,16.9,0,3,6.8,1,1301412
+246,3392.0,6,5,2,2003,21.0,Rural,Townhouse,Good,Yes,Unfurnished,3.7,1,2,5.0,0,464950
+247,1154.0,1,1,1,2013,11.0,Uptown,Villa,Excellent,Yes,Semi-Furnished,28.0,3,0,7.0,1,310682
+248,1259.0,1,1,2,2022,2.0,City Center,Bungalow,Excellent,Yes,Semi-Furnished,10.3,0,3,7.4,1,352312
+249,2298.0,3,3,2,1983,41.0,Rural,Condo,Fair,Yes,Unfurnished,7.0,4,0,9.0,1,212553
+250,3471.0,3,3,3,1985,39.0,Waterfront,Condo,Good,Yes,Furnished,15.1,0,1,9.6,1,957634
+251,3926.0,5,4,1,2012,12.0,Waterfront,Townhouse,Good,No,Semi-Furnished,8.7,0,2,5.6,1,1289626
+252,754.0,5,4,3,2021,3.0,Rural,Villa,Fair,No,Semi-Furnished,16.3,4,0,8.2,0,159023
+253,4323.0,2,2,3,1978,46.0,Waterfront,Condo,Fair,Yes,Semi-Furnished,10.8,5,0,9.7,1,1106702
+254,2376.0,2,1,1,1979,45.0,Rural,Townhouse,Excellent,No,Unfurnished,4.4,3,3,2.4,0,328805
+255,3257.0,1,1,3,1986,38.0,Suburbs,Bungalow,Good,No,Semi-Furnished,8.3,5,0,1.2,1,484984
+256,3124.0,3,3,1,1981,43.0,Rural,Condo,Excellent,Yes,Semi-Furnished,13.4,5,0,8.8,1,387813
+257,4621.0,1,1,2,1975,49.0,Rural,Townhouse,Fair,Yes,Semi-Furnished,1.4,5,1,2.8,0,489730
+258,3504.0,1,1,1,1988,36.0,Waterfront,Townhouse,Good,Yes,Semi-Furnished,23.2,2,2,1.4,1,999947
+259,4234.0,3,2,1,2012,12.0,Waterfront,Apartment,Poor,No,Furnished,18.8,5,3,2.4,0,796017
+260,1744.0,2,1,1,2010,14.0,Downtown,Bungalow,Excellent,No,Unfurnished,18.2,2,3,4.5,0,348860
+261,1508.0,6,6,3,2022,2.0,Downtown,Apartment,Excellent,Yes,Unfurnished,16.6,4,0,3.0,1,550275
+262,4814.0,6,5,1,1998,26.0,Suburbs,Villa,Good,Yes,Furnished,17.9,3,1,3.7,0,1229821
+263,2010.0,6,5,1,1975,49.0,Downtown,Apartment,Good,Yes,Furnished,28.1,5,0,9.8,0,452667
+264,2459.0,3,2,1,1994,30.0,Rural,Apartment,Excellent,Yes,Unfurnished,0.8,1,0,7.3,1,301510
+265,3008.0,4,3,2,1993,31.0,Waterfront,Condo,Poor,Yes,Semi-Furnished,1.9,4,3,7.4,1,691845
+266,3182.0,4,4,1,1994,30.0,Downtown,Townhouse,Excellent,No,Semi-Furnished,6.1,2,0,1.9,0,981499
+267,1489.0,4,3,3,1985,39.0,Downtown,Bungalow,Good,No,Unfurnished,5.4,3,0,7.6,0,361651
+268,4784.0,5,5,1,2021,3.0,Suburbs,Apartment,Fair,No,Semi-Furnished,5.8,0,1,7.7,1,641572
+269,754.0,2,2,1,1985,39.0,Uptown,Bungalow,Good,No,Furnished,20.3,3,3,6.9,0,100565
+270,4663.0,2,1,2,1975,49.0,Suburbs,Apartment,Fair,No,Semi-Furnished,14.1,3,2,3.1,0,548466
+271,4952.0,5,5,1,2006,18.0,Rural,Villa,Excellent,Yes,Semi-Furnished,29.8,5,1,4.8,1,1037690
+272,755.0,1,1,3,1990,34.0,Waterfront,Apartment,Good,No,Semi-Furnished,7.2,5,1,8.6,1,172757
+273,1507.0,6,5,1,1973,51.0,Suburbs,Condo,Excellent,Yes,Unfurnished,9.7,2,1,7.0,1,364384
+274,2255.0,4,4,3,2003,21.0,Downtown,Townhouse,Excellent,No,Furnished,29.5,2,3,7.6,0,581091
+275,3071.0,6,5,2,1997,27.0,Waterfront,Villa,Poor,Yes,Semi-Furnished,25.0,5,0,6.3,1,1029586
+276,4408.0,4,4,1,2007,17.0,Waterfront,Apartment,Excellent,No,Unfurnished,14.4,5,2,5.0,1,1383900
+277,3497.0,6,6,2,2010,14.0,Downtown,Bungalow,Good,Yes,Semi-Furnished,16.9,1,3,7.8,0,844843
+278,,1,1,1,1997,,Suburbs,Villa,Good,Yes,Furnished,,1,0,,0,720498
+279,4265.0,6,5,3,1986,38.0,Downtown,Villa,Good,Yes,Semi-Furnished,14.7,4,1,7.1,1,1637037
+280,4879.0,6,5,2,1983,41.0,Uptown,Apartment,Fair,Yes,Furnished,6.6,5,3,10.0,1,874417
+281,3883.0,3,3,1,1976,48.0,Waterfront,Villa,Excellent,No,Semi-Furnished,24.9,0,0,8.0,1,2095606
+282,598.0,6,5,3,1991,33.0,City Center,Bungalow,Good,No,Furnished,16.4,1,2,3.6,1,283744
+283,696.0,3,3,2,2020,4.0,City Center,Villa,Poor,Yes,Semi-Furnished,5.0,2,2,3.5,1,294855
+284,3029.0,2,2,1,1970,54.0,Rural,Bungalow,Good,Yes,Furnished,15.4,3,0,7.0,1,310607
+285,1377.0,5,4,2,1998,26.0,Downtown,Apartment,Poor,Yes,Semi-Furnished,12.7,4,3,9.1,0,259881
+286,2368.0,6,5,1,2021,3.0,Downtown,Townhouse,Excellent,Yes,Semi-Furnished,26.4,1,1,6.2,0,806130
+287,3165.0,2,1,3,2000,24.0,Rural,Villa,Good,Yes,Unfurnished,4.2,3,0,5.7,1,481953
+288,1888.0,3,3,3,1999,25.0,Rural,Townhouse,Good,No,Unfurnished,26.3,3,1,2.4,1,244932
+289,2915.0,6,5,2,1984,40.0,Rural,Bungalow,Fair,Yes,Furnished,15.6,1,2,7.4,1,284371
+290,1069.0,6,6,2,1987,37.0,Waterfront,Villa,Poor,Yes,Semi-Furnished,12.4,0,0,7.3,1,451595
+291,3137.0,1,1,1,2004,20.0,Uptown,Condo,Good,Yes,Furnished,5.3,0,2,9.7,1,602466
+292,1565.0,2,1,3,2019,5.0,Downtown,Townhouse,Good,Yes,Unfurnished,21.2,4,1,3.7,0,358544
+293,921.0,4,4,1,1999,25.0,Waterfront,Villa,Excellent,Yes,Furnished,27.8,0,1,7.8,1,530786
+294,3383.0,4,4,3,2003,21.0,Rural,Townhouse,Good,No,Furnished,11.6,4,0,4.9,1,463838
+295,1704.0,1,1,2,2011,13.0,Downtown,Villa,Good,Yes,Unfurnished,7.6,2,0,6.0,0,545515
+296,1044.0,3,2,1,1980,44.0,Waterfront,Apartment,Poor,Yes,Semi-Furnished,16.9,1,0,8.3,0,163877
+297,4666.0,4,3,1,1996,28.0,Uptown,Townhouse,Good,Yes,Furnished,24.0,3,2,3.0,1,1053984
+298,4139.0,4,3,3,1993,31.0,Waterfront,Condo,Good,Yes,Unfurnished,0.6,4,1,4.1,1,1228356
+299,1723.0,5,4,3,2004,20.0,Uptown,Condo,Excellent,Yes,Semi-Furnished,19.1,0,1,8.0,0,485233
+300,3672.0,2,2,3,2008,16.0,Rural,Bungalow,Excellent,No,Unfurnished,18.1,4,2,6.1,0,380037
+301,1267.0,3,3,2,1977,47.0,Uptown,Villa,Excellent,No,Furnished,9.9,5,0,1.8,1,567734
+302,4157.0,6,6,1,2020,4.0,Downtown,Townhouse,Good,Yes,Semi-Furnished,13.8,4,3,4.9,1,1160589
+303,1154.0,2,2,3,1987,37.0,Rural,Bungalow,Fair,Yes,Semi-Furnished,7.8,0,0,6.3,1,114763
+304,2946.0,3,2,2,1982,42.0,Downtown,Townhouse,Good,Yes,Unfurnished,23.8,5,3,9.2,1,691665
+305,720.0,4,4,3,2014,10.0,City Center,Villa,Good,Yes,Unfurnished,19.2,5,3,2.7,1,492883
+306,4166.0,5,5,1,1993,31.0,Suburbs,Condo,Excellent,No,Unfurnished,16.2,0,2,8.3,0,818347
+307,4777.0,2,2,3,2020,4.0,Uptown,Apartment,Fair,No,Semi-Furnished,12.1,5,1,2.2,1,800796
+308,4902.0,4,3,1,1992,32.0,Suburbs,Condo,Fair,Yes,Semi-Furnished,9.1,1,1,3.2,0,761725
+309,3069.0,3,3,2,1981,43.0,Suburbs,Bungalow,Excellent,Yes,Furnished,24.8,3,1,3.2,1,563871
+310,1513.0,2,1,2,2018,6.0,Uptown,Apartment,Fair,Yes,Semi-Furnished,13.8,1,1,8.9,0,224566
+311,2551.0,6,6,3,1999,25.0,Rural,Bungalow,Good,No,Furnished,15.3,1,2,2.8,1,346845
+312,4485.0,2,1,1,2000,24.0,City Center,Villa,Excellent,No,Unfurnished,15.9,0,3,8.1,0,1798782
+313,4810.0,4,4,1,1997,27.0,Downtown,Apartment,Good,Yes,Unfurnished,13.7,0,1,5.2,1,972935
+314,3519.0,2,1,1,1991,33.0,Waterfront,Bungalow,Good,Yes,Semi-Furnished,8.1,3,3,10.0,0,906433
+315,4181.0,6,6,3,2013,11.0,Downtown,Villa,Excellent,No,Unfurnished,4.1,4,2,8.6,0,1881794
+316,1943.0,5,4,1,1997,27.0,Waterfront,Condo,Poor,Yes,Unfurnished,3.4,1,0,7.7,0,464432
+317,4696.0,5,4,1,1982,42.0,Downtown,Villa,Fair,Yes,Semi-Furnished,22.8,5,2,8.8,1,1398232
+318,3510.0,4,4,1,1994,30.0,Uptown,Townhouse,Good,Yes,Furnished,7.1,3,1,6.7,0,770188
+319,1072.0,3,2,1,2013,11.0,City Center,Villa,Good,No,Semi-Furnished,2.1,1,0,8.6,1,512145
+320,1832.0,4,3,3,2020,4.0,Waterfront,Villa,Good,Yes,Furnished,24.0,4,2,3.4,1,946387
+321,4502.0,5,5,3,2015,9.0,Rural,Townhouse,Good,Yes,Semi-Furnished,5.0,5,2,1.9,1,617405
+322,3634.0,1,1,1,1976,48.0,Downtown,Bungalow,Good,No,Semi-Furnished,18.9,1,3,6.5,1,713811
+323,4586.0,1,1,1,2014,10.0,Downtown,Bungalow,Excellent,Yes,Unfurnished,10.5,2,2,4.9,1,1117047
+324,,2,2,2,1975,,Waterfront,Villa,Good,Yes,Semi-Furnished,,3,0,,0,363198
+325,4700.0,6,6,2,1993,31.0,Rural,Townhouse,Fair,Yes,Semi-Furnished,12.7,0,2,5.7,0,518820
+326,2497.0,2,2,1,1988,36.0,Rural,Townhouse,Good,Yes,Furnished,0.9,1,1,4.3,1,340148
+327,1271.0,1,1,1,1988,36.0,Uptown,Condo,Excellent,No,Unfurnished,25.3,5,3,6.6,0,216192
+328,933.0,5,4,2,2005,19.0,Uptown,Bungalow,Fair,Yes,Furnished,15.6,5,0,1.3,1,251079
+329,3599.0,2,1,2,2020,4.0,Uptown,Apartment,Excellent,Yes,Furnished,4.6,3,0,9.7,0,823808
+330,3229.0,4,3,1,1978,46.0,Uptown,Bungalow,Good,Yes,Unfurnished,7.5,3,2,9.3,1,689537
+331,3907.0,6,5,3,2017,7.0,Uptown,Bungalow,Excellent,No,Unfurnished,13.7,5,1,9.4,0,1084791
+332,3640.0,4,3,3,2005,19.0,Uptown,Condo,Good,No,Unfurnished,6.1,5,3,4.3,1,843738
+333,1365.0,6,5,1,2007,17.0,City Center,Apartment,Fair,Yes,Semi-Furnished,8.4,5,0,5.8,1,422216
+334,3293.0,5,5,1,2009,15.0,Rural,Condo,Good,Yes,Unfurnished,16.3,1,3,9.6,0,380320
+335,3411.0,2,1,2,1998,26.0,Uptown,Apartment,Excellent,No,Unfurnished,25.1,5,2,9.1,0,701179
+336,2915.0,6,5,2,1993,31.0,Rural,Villa,Fair,Yes,Unfurnished,12.4,0,1,8.1,0,478136
+337,750.0,4,4,3,2017,7.0,Rural,Apartment,Fair,No,Furnished,21.7,5,2,4.7,1,97187
+338,4257.0,2,2,1,1974,50.0,Suburbs,Condo,Fair,No,Furnished,26.4,0,3,6.1,0,460377
+339,1418.0,2,2,2,2022,2.0,City Center,Bungalow,Excellent,No,Semi-Furnished,6.9,1,2,8.1,0,401540
+340,1673.0,4,3,3,2011,13.0,Uptown,Apartment,Good,Yes,Furnished,24.3,3,3,3.5,1,361695
+341,3703.0,1,1,3,2014,10.0,Downtown,Apartment,Poor,Yes,Semi-Furnished,22.8,0,0,6.6,1,485725
+342,932.0,6,5,3,1995,29.0,Waterfront,Townhouse,Fair,No,Furnished,11.0,1,0,8.5,0,409615
+343,1335.0,4,3,2,1983,41.0,Downtown,Bungalow,Excellent,Yes,Unfurnished,29.7,5,2,7.4,0,352472
+344,2746.0,5,4,2,2008,16.0,City Center,Villa,Excellent,Yes,Furnished,8.2,1,0,5.3,1,1399088
+345,,3,3,1,1998,,Waterfront,Condo,Good,No,Semi-Furnished,,5,3,,1,803023
+346,1397.0,4,4,1,2021,3.0,City Center,Villa,Poor,No,Furnished,23.3,1,0,9.9,0,398608
+347,4132.0,2,1,3,1975,49.0,Rural,Bungalow,Good,Yes,Unfurnished,13.3,3,1,6.4,1,404795
+348,4315.0,2,1,3,1976,48.0,Waterfront,Apartment,Good,Yes,Semi-Furnished,10.3,0,1,8.1,0,1081522
+349,746.0,4,3,2,2006,18.0,Rural,Apartment,Excellent,Yes,Unfurnished,5.8,3,2,7.5,0,134063
+350,2929.0,3,3,2,2022,2.0,Downtown,Bungalow,Good,No,Unfurnished,23.1,2,2,7.3,1,601368
+351,1490.0,4,3,1,1987,37.0,Downtown,Apartment,Fair,No,Semi-Furnished,23.7,5,2,7.4,0,242147
+352,3810.0,3,3,1,1992,32.0,Waterfront,Apartment,Good,Yes,Unfurnished,17.2,0,2,5.1,1,816665
+353,1426.0,3,2,1,2013,11.0,Waterfront,Apartment,Fair,Yes,Unfurnished,28.7,3,3,5.3,1,317903
+354,3938.0,5,5,2,2007,17.0,Uptown,Condo,Poor,No,Furnished,9.9,0,3,5.2,1,581591
+355,3107.0,6,5,3,1970,54.0,City Center,Condo,Excellent,Yes,Unfurnished,7.0,2,1,1.3,0,1039709
+356,1574.0,2,2,1,1973,51.0,Uptown,Townhouse,Good,Yes,Unfurnished,20.5,4,3,3.2,0,335580
+357,4522.0,2,2,1,2020,4.0,City Center,Villa,Good,No,Unfurnished,22.9,5,0,2.4,1,1753611
+358,4299.0,3,3,2,2013,11.0,Uptown,Bungalow,Fair,Yes,Unfurnished,7.1,5,1,9.0,0,667822
+359,,2,2,1,2016,,Rural,Bungalow,Good,No,Semi-Furnished,,1,2,,1,409275
+360,3938.0,1,1,3,2004,20.0,Waterfront,Bungalow,Good,Yes,Furnished,24.4,5,2,2.2,0,960235
+361,3991.0,3,3,2,1992,32.0,Downtown,Townhouse,Fair,Yes,Unfurnished,29.3,5,3,2.1,0,840142
+362,1206.0,2,1,1,1996,28.0,City Center,Condo,Good,No,Unfurnished,19.5,3,1,7.3,0,248099
+363,,1,1,1,1995,,City Center,Townhouse,Poor,Yes,Semi-Furnished,,5,3,,1,684376
+364,1253.0,5,4,2,2021,3.0,Downtown,Bungalow,Good,No,Unfurnished,29.9,5,3,5.2,1,327468
+365,1087.0,2,1,2,1977,47.0,Uptown,Villa,Excellent,Yes,Semi-Furnished,26.9,2,3,2.1,0,328793
+366,1834.0,1,1,1,2012,12.0,City Center,Apartment,Good,Yes,Furnished,15.6,2,1,8.6,1,375685
+367,2347.0,4,3,3,1985,39.0,Rural,Condo,Fair,Yes,Furnished,24.8,0,2,9.6,0,214246
+368,4434.0,6,6,2,2010,14.0,Waterfront,Condo,Good,Yes,Unfurnished,24.6,0,0,9.6,0,1254159
+369,4426.0,4,4,3,1972,52.0,Downtown,Townhouse,Fair,Yes,Unfurnished,28.1,5,2,5.0,1,858605
+370,3817.0,1,1,1,2001,23.0,Waterfront,Condo,Poor,Yes,Unfurnished,25.3,5,1,6.8,1,722976
+371,4520.0,3,2,3,1974,50.0,City Center,Bungalow,Good,Yes,Semi-Furnished,19.5,1,2,6.4,0,1043221
+372,3655.0,3,3,1,1989,35.0,City Center,Bungalow,Poor,Yes,Unfurnished,18.5,0,2,4.2,0,625029
+373,4802.0,2,1,1,1983,41.0,Downtown,Townhouse,Excellent,No,Unfurnished,14.3,3,0,5.0,1,1270242
+374,2698.0,4,3,1,2001,23.0,Rural,Bungalow,Excellent,No,Furnished,19.0,5,2,1.6,1,352560
+375,664.0,3,2,1,1995,29.0,Suburbs,Villa,Excellent,No,Unfurnished,24.0,3,2,8.2,1,149189
+376,2498.0,3,2,3,2016,8.0,Downtown,Townhouse,Fair,Yes,Furnished,29.1,5,2,3.2,0,522370
+377,3557.0,4,3,1,1975,49.0,Suburbs,Villa,Good,Yes,Unfurnished,14.3,3,3,5.1,1,877152
+378,2584.0,5,5,1,2005,19.0,Uptown,Apartment,Excellent,No,Furnished,17.4,4,1,5.3,0,620220
+379,4928.0,3,3,3,2009,15.0,Suburbs,Villa,Good,Yes,Unfurnished,13.6,3,1,6.0,1,1283376
+380,902.0,6,5,2,2020,4.0,Rural,Apartment,Good,Yes,Furnished,20.2,0,0,8.4,0,128844
+381,,1,1,3,1974,,Uptown,Apartment,Excellent,No,Semi-Furnished,,5,3,,0,139232
+382,544.0,2,1,3,1982,42.0,Suburbs,Villa,Fair,No,Furnished,1.0,0,3,7.0,1,111633
+383,4657.0,3,3,3,2001,23.0,Uptown,Townhouse,Fair,Yes,Furnished,16.5,3,2,5.7,1,874189
+384,2967.0,6,6,1,1985,39.0,Suburbs,Bungalow,Good,Yes,Furnished,3.1,2,1,1.9,1,549330
+385,1367.0,6,6,1,1970,54.0,Rural,Bungalow,Poor,No,Unfurnished,1.3,2,0,4.6,0,136535
+386,518.0,3,3,1,1982,42.0,Suburbs,Apartment,Good,Yes,Unfurnished,23.8,2,3,9.6,1,63914
+387,864.0,5,5,2,1980,44.0,Suburbs,Apartment,Poor,No,Unfurnished,8.1,5,2,10.0,1,128387
+388,4332.0,1,1,1,2022,2.0,Suburbs,Townhouse,Good,No,Semi-Furnished,10.5,1,0,7.6,0,729029
+389,1079.0,2,2,2,1977,47.0,Downtown,Condo,Good,No,Semi-Furnished,2.4,4,3,3.0,1,261636
+390,1045.0,3,3,1,1994,30.0,Downtown,Villa,Excellent,Yes,Furnished,5.8,3,0,1.9,1,573155
+391,,2,2,3,2009,,Downtown,Apartment,Fair,Yes,Semi-Furnished,,1,3,,0,748445
+392,3539.0,4,4,1,2001,23.0,Rural,Bungalow,Good,No,Furnished,15.1,2,0,8.7,0,336387
+393,4637.0,6,6,2,1993,31.0,Uptown,Townhouse,Excellent,No,Furnished,26.5,3,3,7.5,0,1220920
+394,4544.0,6,6,2,1997,27.0,City Center,Villa,Excellent,No,Furnished,12.2,1,3,9.0,0,2236945
+395,4826.0,3,3,1,1983,41.0,Suburbs,Townhouse,Good,Yes,Semi-Furnished,8.4,0,0,6.5,1,773920
+396,952.0,3,2,3,2014,10.0,Suburbs,Villa,Good,Yes,Unfurnished,10.8,2,3,2.2,1,312946
+397,4461.0,4,4,1,1972,52.0,Rural,Villa,Fair,No,Semi-Furnished,21.5,1,3,2.0,1,558569
+398,1881.0,5,5,1,2005,19.0,Suburbs,Apartment,Fair,No,Furnished,16.9,5,3,1.4,0,280261
+399,1967.0,3,3,1,1996,28.0,Downtown,Townhouse,Excellent,No,Furnished,27.2,0,0,6.1,1,471359
+400,3238.0,6,6,3,1989,35.0,City Center,Townhouse,Fair,No,Semi-Furnished,18.3,2,0,3.2,1,849865
+401,1716.0,2,2,2,2016,8.0,Waterfront,Bungalow,Excellent,Yes,Furnished,15.0,4,3,7.6,1,563991
+402,1380.0,1,1,3,1984,40.0,Suburbs,Bungalow,Fair,No,Furnished,23.7,2,3,7.2,0,125769
+403,4314.0,2,1,2,1996,28.0,Downtown,Apartment,Fair,No,Semi-Furnished,28.5,5,0,3.9,1,667796
+404,3649.0,5,4,2,2022,2.0,Waterfront,Apartment,Good,Yes,Semi-Furnished,11.0,4,2,2.6,1,1007612
+405,584.0,1,1,2,2014,10.0,City Center,Condo,Fair,No,Semi-Furnished,7.9,4,3,1.9,1,143305
+406,4644.0,2,2,3,2010,14.0,Waterfront,Bungalow,Good,Yes,Furnished,18.7,4,2,7.6,0,1111085
+407,1668.0,2,2,1,1997,27.0,Downtown,Villa,Good,Yes,Furnished,15.2,3,0,5.1,0,547181
+408,4664.0,4,4,1,1994,30.0,Uptown,Townhouse,Fair,No,Unfurnished,29.7,3,3,3.9,1,886675
+409,3629.0,5,4,1,2011,13.0,Uptown,Apartment,Good,Yes,Unfurnished,14.1,4,2,8.7,0,738615
+410,4145.0,6,6,1,2013,11.0,Waterfront,Townhouse,Good,Yes,Semi-Furnished,2.7,0,0,6.3,1,1445258
+411,3026.0,4,4,1,2015,9.0,Rural,Townhouse,Good,Yes,Unfurnished,29.3,4,2,5.7,1,349504
+412,,1,1,3,2002,,Waterfront,Condo,Fair,Yes,Furnished,,1,1,,0,700886
+413,4016.0,6,5,3,2015,9.0,Suburbs,Bungalow,Good,Yes,Unfurnished,5.8,4,0,8.3,1,693978
+414,3867.0,4,4,3,1983,41.0,Suburbs,Apartment,Excellent,Yes,Furnished,27.2,3,1,7.2,0,614686
+415,2694.0,5,5,3,1977,47.0,Uptown,Townhouse,Fair,No,Semi-Furnished,10.5,3,0,5.0,0,550619
+416,4055.0,3,3,3,2017,7.0,Rural,Apartment,Fair,Yes,Semi-Furnished,11.6,1,0,4.4,1,367394
+417,945.0,3,3,3,1983,41.0,Downtown,Villa,Excellent,Yes,Furnished,27.2,1,3,7.9,1,360273
+418,4126.0,1,1,3,1970,54.0,Suburbs,Condo,Excellent,Yes,Unfurnished,16.1,2,1,5.7,0,751780
+419,4516.0,3,3,1,1985,39.0,Uptown,Villa,Excellent,No,Semi-Furnished,4.6,0,1,7.3,1,1782852
+420,4375.0,4,4,2,1987,37.0,City Center,Apartment,Good,Yes,Semi-Furnished,11.4,0,1,9.0,0,922869
+421,3837.0,1,1,3,1976,48.0,Uptown,Apartment,Good,No,Unfurnished,21.8,0,0,9.2,1,592393
+422,761.0,6,6,2,1984,40.0,Suburbs,Bungalow,Fair,No,Unfurnished,5.6,5,1,3.5,1,194957
+423,2348.0,5,5,3,1993,31.0,Suburbs,Townhouse,Good,No,Furnished,17.9,3,1,2.7,0,480590
+424,,1,1,3,2018,,Uptown,Townhouse,Good,Yes,Unfurnished,,0,3,,1,1019012
+425,2766.0,6,5,1,2020,4.0,Downtown,Villa,Good,No,Unfurnished,10.6,2,2,7.8,1,1108929
+426,591.0,1,1,2,1982,42.0,Waterfront,Condo,Fair,Yes,Unfurnished,21.0,2,2,4.3,1,109072
+427,4722.0,2,1,1,1978,46.0,Suburbs,Townhouse,Good,No,Furnished,26.6,0,1,2.6,1,742240
+428,4675.0,2,1,1,1984,40.0,Uptown,Bungalow,Poor,No,Furnished,14.4,1,1,1.9,0,578471
+429,3809.0,1,1,2,2004,20.0,Uptown,Villa,Good,Yes,Semi-Furnished,11.8,2,1,3.9,0,1226610
+430,1482.0,3,2,1,1993,31.0,Rural,Villa,Excellent,Yes,Furnished,7.9,1,1,2.2,1,344331
+431,3943.0,2,2,3,2002,22.0,Waterfront,Bungalow,Good,Yes,Semi-Furnished,18.3,3,2,2.4,1,1054559
+432,3033.0,5,5,3,1985,39.0,City Center,Condo,Good,No,Unfurnished,26.5,5,3,7.2,1,767180
+433,1193.0,6,6,3,1977,47.0,Downtown,Bungalow,Good,Yes,Semi-Furnished,10.1,2,0,1.2,0,404125
+434,4620.0,4,4,3,1998,26.0,City Center,Condo,Excellent,Yes,Semi-Furnished,12.2,1,1,2.1,1,1567170
+435,655.0,2,1,3,1992,32.0,Waterfront,Bungalow,Excellent,Yes,Unfurnished,12.5,0,1,8.6,0,175757
+436,4088.0,1,1,1,2014,10.0,Waterfront,Bungalow,Fair,No,Semi-Furnished,17.0,3,2,8.6,0,832787
+437,2312.0,3,3,1,2000,24.0,Waterfront,Apartment,Excellent,No,Furnished,7.2,4,1,4.0,1,784138
+438,4614.0,4,4,3,2009,15.0,City Center,Villa,Fair,No,Furnished,24.8,4,3,1.8,1,1576144
+439,1907.0,6,6,3,2018,6.0,Waterfront,Bungalow,Good,No,Furnished,9.2,0,3,7.3,0,655619
+440,,6,5,1,1983,,Uptown,Bungalow,Good,Yes,Furnished,,3,1,,1,413452
+441,1910.0,2,1,2,2022,2.0,City Center,Townhouse,Good,Yes,Semi-Furnished,15.6,3,2,1.4,1,558592
+442,3997.0,6,5,1,1999,25.0,Waterfront,Villa,Good,No,Semi-Furnished,17.8,3,1,2.4,0,1749335
+443,4872.0,6,6,1,2022,2.0,Uptown,Townhouse,Good,Yes,Unfurnished,5.8,3,1,2.2,1,1211865
+444,1051.0,3,2,1,2008,16.0,Rural,Villa,Excellent,Yes,Semi-Furnished,22.2,4,2,6.3,0,205723
+445,3894.0,3,2,1,1996,28.0,Waterfront,Townhouse,Excellent,Yes,Semi-Furnished,6.1,1,3,9.1,1,1338697
+446,1676.0,3,3,1,2016,8.0,City Center,Bungalow,Good,Yes,Semi-Furnished,3.8,3,0,8.1,1,495231
+447,4832.0,1,1,2,1985,39.0,Suburbs,Bungalow,Good,Yes,Unfurnished,16.6,1,1,5.9,1,681307
+448,1497.0,6,6,3,2020,4.0,Waterfront,Apartment,Poor,No,Furnished,21.4,3,3,4.8,1,377509
+449,4576.0,6,5,3,1975,49.0,Suburbs,Townhouse,Fair,Yes,Semi-Furnished,2.0,2,1,6.6,0,791312
+450,3231.0,6,5,2,2002,22.0,Uptown,Condo,Fair,Yes,Unfurnished,2.5,5,0,5.0,1,713867
+451,4437.0,5,4,3,2013,11.0,Rural,Apartment,Fair,Yes,Unfurnished,24.2,2,2,3.2,1,384148
+452,4552.0,3,2,3,1987,37.0,Downtown,Townhouse,Good,No,Unfurnished,24.4,5,3,7.1,1,1118583
+453,872.0,4,4,3,1985,39.0,Rural,Townhouse,Good,Yes,Furnished,7.7,2,0,8.9,1,156076
+454,2748.0,2,2,2,1981,43.0,Waterfront,Apartment,Poor,No,Semi-Furnished,18.6,3,1,4.4,1,437773
+455,1348.0,4,3,2,1989,35.0,Suburbs,Bungalow,Good,No,Unfurnished,13.6,1,0,8.6,1,226476
+456,3056.0,1,1,3,2014,10.0,Suburbs,Townhouse,Good,Yes,Furnished,19.2,5,3,4.9,0,494608
+457,2822.0,1,1,3,2009,15.0,City Center,Bungalow,Excellent,No,Unfurnished,26.0,4,2,4.6,0,757167
+458,1003.0,6,5,3,1998,26.0,Suburbs,Apartment,Good,No,Unfurnished,2.9,0,1,1.3,1,247255
+459,3689.0,4,3,1,1999,25.0,City Center,Bungalow,Good,No,Unfurnished,23.5,5,2,7.3,1,853134
+460,1202.0,6,5,1,1995,29.0,Uptown,Villa,Fair,No,Unfurnished,15.0,5,2,8.3,1,422651
+461,4125.0,5,4,1,1991,33.0,Downtown,Condo,Good,Yes,Unfurnished,17.1,4,0,7.0,0,900463
+462,814.0,1,1,2,2002,22.0,Waterfront,Townhouse,Good,Yes,Furnished,19.8,3,0,2.4,0,212496
+463,2876.0,1,1,3,2022,2.0,City Center,Condo,Poor,Yes,Semi-Furnished,27.7,2,3,1.9,1,422796
+464,1540.0,4,4,2,2008,16.0,Downtown,Bungalow,Excellent,Yes,Semi-Furnished,2.2,2,3,6.2,1,486509
+465,4878.0,1,1,2,2016,8.0,Suburbs,Townhouse,Good,No,Semi-Furnished,1.4,1,2,4.6,1,934135
+466,3490.0,5,5,2,1998,26.0,Suburbs,Bungalow,Excellent,Yes,Semi-Furnished,5.8,3,3,4.9,0,729888
+467,757.0,5,4,3,1991,33.0,Downtown,Villa,Fair,No,Furnished,29.6,4,2,9.7,0,259631
+468,1074.0,5,5,1,2014,10.0,Suburbs,Apartment,Poor,No,Furnished,21.6,3,1,7.5,1,136332
+469,2052.0,2,2,3,1982,42.0,Uptown,Townhouse,Good,No,Furnished,18.6,3,2,4.7,0,420071
+470,1257.0,5,5,3,1978,46.0,Uptown,Villa,Fair,No,Unfurnished,1.9,2,3,1.2,1,541637
+471,3310.0,5,4,2,1993,31.0,Downtown,Villa,Good,Yes,Unfurnished,26.4,4,3,1.3,1,1223768
+472,1604.0,2,2,2,1984,40.0,City Center,Townhouse,Poor,Yes,Unfurnished,24.5,0,2,7.2,0,247301
+473,3959.0,6,5,2,2005,19.0,City Center,Bungalow,Fair,Yes,Semi-Furnished,20.1,5,0,8.5,0,902564
+474,4492.0,3,2,1,1982,42.0,Downtown,Villa,Fair,Yes,Unfurnished,10.5,2,2,7.4,0,1301475
+475,703.0,1,1,1,1996,28.0,City Center,Condo,Excellent,Yes,Semi-Furnished,2.6,4,2,4.7,1,227233
+476,3275.0,5,5,1,2013,11.0,City Center,Villa,Poor,Yes,Unfurnished,17.6,1,0,1.3,0,997639
+477,2832.0,1,1,3,2006,18.0,Uptown,Bungalow,Fair,No,Semi-Furnished,21.7,5,1,9.7,0,378201
+478,2492.0,4,4,2,1976,48.0,City Center,Bungalow,Good,Yes,Unfurnished,3.3,5,0,9.9,1,709786
+479,2743.0,1,1,3,1977,47.0,Rural,Condo,Fair,Yes,Unfurnished,19.2,2,3,5.9,0,229881
+480,806.0,6,5,1,2006,18.0,Waterfront,Villa,Good,No,Furnished,8.9,1,0,1.6,1,650855
+481,2187.0,2,2,2,2010,14.0,Suburbs,Bungalow,Fair,Yes,Unfurnished,23.0,2,3,5.9,0,259943
+482,4609.0,1,1,1,1983,41.0,Rural,Townhouse,Excellent,Yes,Unfurnished,16.4,3,3,9.0,1,554715
+483,2360.0,1,1,2,1981,43.0,City Center,Apartment,Fair,No,Furnished,4.3,4,2,7.1,0,407573
+484,2461.0,1,1,2,2005,19.0,Uptown,Apartment,Good,No,Semi-Furnished,16.0,1,2,7.5,0,408519
+485,1222.0,3,3,3,2021,3.0,Downtown,Apartment,Excellent,No,Furnished,12.2,5,1,1.8,1,427651
+486,1279.0,3,3,3,2009,15.0,City Center,Villa,Excellent,Yes,Furnished,5.8,2,3,2.0,0,779083
+487,1028.0,4,3,1,1986,38.0,Uptown,Condo,Excellent,No,Semi-Furnished,25.3,5,2,2.1,1,283516
+488,843.0,2,2,3,2009,15.0,Waterfront,Bungalow,Good,No,Unfurnished,0.8,1,3,9.1,0,254503
+489,4286.0,1,1,3,2022,2.0,City Center,Townhouse,Good,Yes,Semi-Furnished,9.7,5,1,5.7,1,1233671
+490,4182.0,1,1,3,1998,26.0,Downtown,Townhouse,Good,No,Unfurnished,0.9,2,3,8.1,1,979895
+491,708.0,1,1,2,1996,28.0,Uptown,Villa,Good,No,Unfurnished,3.3,2,1,2.0,0,228179
+492,3906.0,1,1,3,1970,54.0,Uptown,Apartment,Good,Yes,Semi-Furnished,9.3,0,1,9.3,0,654038
+493,1811.0,3,3,1,2021,3.0,Uptown,Villa,Fair,Yes,Furnished,2.1,5,1,8.4,1,567019
+494,2799.0,6,6,2,2003,21.0,Waterfront,Condo,Excellent,No,Semi-Furnished,18.1,0,2,3.0,1,1133675
+495,3836.0,6,5,2,1973,51.0,City Center,Condo,Poor,No,Unfurnished,3.1,0,0,8.9,0,792200
+496,2447.0,4,3,3,1993,31.0,Waterfront,Bungalow,Fair,Yes,Semi-Furnished,21.2,5,0,3.4,1,560876
+497,1419.0,5,4,2,1990,34.0,Suburbs,Bungalow,Good,No,Semi-Furnished,2.1,1,2,2.8,0,282024
+498,2544.0,2,1,1,2002,22.0,Suburbs,Condo,Good,Yes,Unfurnished,2.2,3,3,3.4,0,397179
+499,918.0,6,6,1,1976,48.0,City Center,Condo,Fair,Yes,Furnished,9.5,2,2,9.2,1,326802
+500,2249.0,1,1,2,1970,54.0,Waterfront,Condo,Excellent,Yes,Semi-Furnished,26.9,4,3,9.2,1,610727
+501,3342.0,6,5,3,2010,14.0,Downtown,Villa,Excellent,No,Unfurnished,19.4,0,1,4.0,1,1534884
+502,1599.0,4,3,3,1972,52.0,Uptown,Condo,Excellent,No,Unfurnished,23.2,1,2,7.3,0,401537
+503,3892.0,5,5,2,2013,11.0,Uptown,Townhouse,Fair,Yes,Semi-Furnished,4.7,5,0,7.1,0,796237
+504,3272.0,6,5,1,2020,4.0,City Center,Apartment,Excellent,Yes,Furnished,25.1,1,3,8.3,1,947876
+505,2980.0,4,3,2,1984,40.0,Suburbs,Condo,Good,Yes,Semi-Furnished,0.7,1,2,3.7,0,554212
+506,2045.0,3,3,3,2000,24.0,Suburbs,Apartment,Poor,No,Furnished,6.8,5,2,5.6,0,212749
+507,1570.0,5,4,3,1985,39.0,Uptown,Villa,Fair,No,Furnished,18.7,4,3,7.0,0,460078
+508,2350.0,4,4,2,1979,45.0,City Center,Apartment,Good,No,Furnished,11.6,5,1,1.2,1,565678
+509,4698.0,6,5,1,1998,26.0,Waterfront,Villa,Excellent,No,Furnished,29.5,4,1,4.4,0,2637525
+510,3439.0,3,3,2,1975,49.0,Suburbs,Townhouse,Fair,No,Semi-Furnished,1.4,5,1,7.3,0,502345
+511,2403.0,4,3,1,1998,26.0,Waterfront,Villa,Good,Yes,Unfurnished,30.0,0,1,3.3,1,1052943
+512,1178.0,4,3,1,1986,38.0,Suburbs,Villa,Excellent,Yes,Unfurnished,18.9,4,3,9.6,1,376819
+513,1488.0,6,5,2,2022,2.0,Suburbs,Bungalow,Excellent,Yes,Unfurnished,17.0,0,0,1.3,0,366562
+514,2975.0,5,5,2,1991,33.0,Rural,Condo,Poor,No,Unfurnished,2.3,4,2,9.6,1,235752
+515,2107.0,3,2,1,1993,31.0,Suburbs,Condo,Good,No,Unfurnished,8.6,4,2,3.0,0,345516
+516,3369.0,1,1,1,1986,38.0,Downtown,Townhouse,Fair,Yes,Unfurnished,27.8,5,1,1.4,1,631453
+517,2002.0,2,2,1,1990,34.0,City Center,Townhouse,Fair,No,Semi-Furnished,11.0,4,3,3.6,1,474139
+518,2289.0,5,5,1,2020,4.0,City Center,Condo,Good,Yes,Furnished,20.0,0,0,8.1,0,639756
+519,1925.0,3,3,3,2019,5.0,Waterfront,Bungalow,Good,Yes,Unfurnished,30.0,5,0,7.8,0,510293
+520,2940.0,4,3,2,1980,44.0,Suburbs,Condo,Good,No,Semi-Furnished,8.3,2,2,2.9,1,485393
+521,2542.0,3,2,1,1976,48.0,Downtown,Bungalow,Good,No,Unfurnished,17.5,0,1,2.8,1,519806
+522,1778.0,2,1,2,2011,13.0,Waterfront,Townhouse,Good,No,Unfurnished,21.0,2,2,6.8,1,480304
+523,3094.0,6,6,1,2008,16.0,Rural,Apartment,Fair,Yes,Furnished,5.4,1,2,5.1,0,310655
+524,,2,1,2,1974,,Waterfront,Townhouse,Good,Yes,Furnished,,5,0,,0,862456
+525,4303.0,1,1,2,2013,11.0,Waterfront,Townhouse,Fair,No,Furnished,14.0,1,3,1.2,0,1098419
+526,2705.0,1,1,1,2017,7.0,Suburbs,Villa,Good,Yes,Unfurnished,11.9,5,0,6.5,0,645051
+527,1527.0,2,2,1,1990,34.0,Rural,Villa,Good,Yes,Unfurnished,21.6,5,2,7.6,1,249216
+528,4039.0,5,4,2,1987,37.0,Waterfront,Villa,Good,No,Unfurnished,2.6,0,1,9.9,1,1918574
+529,3983.0,5,4,2,2004,20.0,Downtown,Villa,Good,Yes,Furnished,29.2,2,1,7.1,0,1312566
+530,2741.0,4,4,2,1989,35.0,Downtown,Bungalow,Fair,No,Semi-Furnished,0.9,5,3,3.1,0,554219
+531,3265.0,1,1,3,1984,40.0,City Center,Condo,Excellent,No,Unfurnished,18.2,2,3,2.0,1,858361
+532,1673.0,4,3,1,1974,50.0,Rural,Apartment,Good,Yes,Unfurnished,17.1,5,3,6.8,0,173719
+533,3730.0,1,1,3,1982,42.0,Rural,Townhouse,Excellent,Yes,Unfurnished,4.5,2,2,5.7,1,519236
+534,3850.0,2,2,3,2020,4.0,City Center,Bungalow,Good,No,Semi-Furnished,5.0,1,2,9.1,1,885478
+535,903.0,5,4,1,1981,43.0,Waterfront,Apartment,Good,No,Unfurnished,23.9,0,3,7.5,1,245098
+536,3225.0,5,5,1,1990,34.0,Rural,Bungalow,Good,No,Semi-Furnished,26.7,5,1,5.6,1,324936
+537,3882.0,2,2,3,2006,18.0,Downtown,Bungalow,Poor,No,Unfurnished,8.8,3,1,4.6,1,534408
+538,4663.0,4,3,1,1975,49.0,Downtown,Townhouse,Good,No,Semi-Furnished,13.4,2,1,4.6,0,1118600
+539,587.0,4,3,2,1976,48.0,Suburbs,Condo,Fair,No,Unfurnished,11.0,2,2,3.0,1,117824
+540,1658.0,3,3,2,1995,29.0,Rural,Villa,Good,Yes,Furnished,2.6,3,0,1.2,0,348631
+541,4773.0,1,1,3,2011,13.0,Waterfront,Condo,Good,Yes,Furnished,20.4,0,1,6.2,0,1232762
+542,3357.0,4,4,3,2017,7.0,City Center,Townhouse,Excellent,Yes,Furnished,24.8,2,1,2.9,1,1208450
+543,1881.0,2,2,1,1977,47.0,City Center,Townhouse,Good,Yes,Furnished,9.5,0,1,2.9,0,544276
+544,2564.0,4,3,1,1978,46.0,Waterfront,Townhouse,Good,Yes,Unfurnished,29.7,2,3,2.1,0,791484
+545,2874.0,5,5,3,1996,28.0,Uptown,Apartment,Good,Yes,Furnished,2.7,4,2,2.7,0,628714
+546,817.0,1,1,3,1973,51.0,Suburbs,Condo,Excellent,No,Semi-Furnished,20.0,2,3,1.3,0,108170
+547,2002.0,6,6,2,1990,34.0,City Center,Condo,Excellent,Yes,Furnished,13.7,4,3,7.1,1,813597
+548,2542.0,3,2,2,2000,24.0,Rural,Bungalow,Good,Yes,Furnished,13.7,5,0,4.6,0,256425
+549,2522.0,1,1,1,1990,34.0,Suburbs,Bungalow,Poor,Yes,Furnished,14.0,0,3,6.1,1,227389
+550,618.0,5,4,2,2009,15.0,Rural,Bungalow,Good,Yes,Unfurnished,8.1,2,0,6.7,1,125735
+551,1209.0,5,5,1,1994,30.0,Downtown,Townhouse,Good,Yes,Furnished,21.6,1,3,9.8,1,316185
+552,4057.0,5,5,1,2008,16.0,Suburbs,Condo,Excellent,Yes,Semi-Furnished,21.8,1,1,1.6,1,806694
+553,4640.0,5,4,1,1984,40.0,City Center,Townhouse,Good,Yes,Furnished,8.8,3,2,4.8,1,1382020
+554,4909.0,2,1,2,2022,2.0,Suburbs,Apartment,Good,No,Furnished,25.1,1,3,3.2,0,638537
+555,3750.0,3,2,3,2004,20.0,Suburbs,Bungalow,Excellent,No,Furnished,9.8,4,0,5.3,1,658738
+556,917.0,6,6,3,2018,6.0,Suburbs,Townhouse,Good,No,Semi-Furnished,21.9,1,2,9.3,1,232204
+557,3103.0,5,4,2,2012,12.0,Uptown,Townhouse,Excellent,No,Furnished,4.1,1,0,7.5,1,981013
+558,4354.0,5,5,3,2010,14.0,Suburbs,Apartment,Excellent,Yes,Semi-Furnished,5.5,1,1,7.0,1,896077
+559,1601.0,4,3,1,2006,18.0,Rural,Villa,Excellent,No,Semi-Furnished,9.8,2,3,5.0,0,363571
+560,4921.0,3,3,3,2011,13.0,Downtown,Condo,Excellent,No,Furnished,18.0,3,2,7.0,1,1162955
+561,3928.0,1,1,2,2016,8.0,Waterfront,Villa,Excellent,Yes,Semi-Furnished,19.5,0,1,1.3,0,1952571
+562,2761.0,3,2,3,1997,27.0,Suburbs,Bungalow,Good,No,Unfurnished,12.2,3,3,6.3,0,406037
+563,4669.0,3,3,1,1983,41.0,City Center,Townhouse,Fair,Yes,Furnished,2.8,4,3,6.0,0,1058072
+564,4134.0,6,5,1,1973,51.0,Suburbs,Apartment,Good,No,Furnished,11.5,2,0,4.1,1,608420
+565,1008.0,3,3,2,2022,2.0,City Center,Apartment,Good,No,Semi-Furnished,20.8,5,0,2.8,1,276256
+566,2879.0,6,6,2,1989,35.0,Rural,Condo,Good,Yes,Semi-Furnished,20.3,2,1,8.3,1,334776
+567,3664.0,5,4,2,2003,21.0,City Center,Villa,Poor,No,Furnished,5.2,1,0,1.5,1,1089728
+568,1187.0,5,5,1,1981,43.0,Waterfront,Condo,Good,No,Unfurnished,0.7,1,1,1.6,0,533861
+569,1792.0,2,1,3,2002,22.0,Downtown,Townhouse,Excellent,No,Semi-Furnished,22.7,4,1,5.0,1,463503
+570,4405.0,6,5,3,1993,31.0,City Center,Condo,Good,Yes,Semi-Furnished,3.6,5,1,3.3,1,1403487
+571,,6,5,2,1989,,City Center,Apartment,Excellent,No,Unfurnished,,2,0,,1,1110705
+572,3709.0,1,1,3,1974,50.0,Downtown,Apartment,Good,Yes,Unfurnished,0.6,5,2,6.7,1,722827
+573,824.0,4,4,3,2007,17.0,Waterfront,Bungalow,Good,Yes,Furnished,13.3,0,1,8.0,1,308733
+574,2493.0,3,3,2,1999,25.0,Suburbs,Bungalow,Fair,Yes,Unfurnished,15.3,3,2,3.9,1,327998
+575,4476.0,1,1,2,1993,31.0,City Center,Townhouse,Good,No,Furnished,19.3,2,3,7.7,0,1116944
+576,3270.0,6,5,1,2012,12.0,Downtown,Villa,Fair,No,Unfurnished,9.2,5,0,8.8,1,1078621
+577,4872.0,1,1,1,2009,15.0,Rural,Condo,Poor,No,Semi-Furnished,21.5,0,0,4.1,1,301365
+578,3083.0,2,2,1,1976,48.0,Downtown,Townhouse,Excellent,No,Furnished,5.5,0,2,4.1,0,962439
+579,4057.0,4,3,1,2005,19.0,Rural,Bungalow,Good,Yes,Furnished,25.0,3,3,9.1,1,381407
+580,4087.0,6,6,3,2007,17.0,Waterfront,Condo,Good,Yes,Furnished,17.4,0,3,1.4,0,1278192
+581,651.0,6,5,3,1985,39.0,Suburbs,Bungalow,Good,Yes,Unfurnished,17.7,4,1,4.2,1,168140
+582,1454.0,3,3,1,2021,3.0,Downtown,Condo,Good,Yes,Semi-Furnished,6.7,0,0,2.1,1,398903
+583,4854.0,4,3,1,1984,40.0,Uptown,Villa,Poor,Yes,Furnished,2.7,5,3,1.3,1,1095474
+584,2871.0,2,2,2,2015,9.0,City Center,Townhouse,Fair,Yes,Furnished,14.2,4,3,2.0,1,696428
+585,1691.0,5,5,3,1992,32.0,Waterfront,Condo,Good,Yes,Furnished,18.7,0,1,4.9,0,589607
+586,1187.0,1,1,3,1981,43.0,Downtown,Apartment,Good,Yes,Furnished,3.3,1,1,7.2,0,216754
+587,809.0,3,2,1,1998,26.0,City Center,Apartment,Fair,Yes,Semi-Furnished,28.5,0,2,3.6,1,154542
+588,2002.0,6,5,3,2013,11.0,Downtown,Condo,Poor,Yes,Unfurnished,29.4,4,0,8.6,0,340718
+589,3627.0,5,5,2,2017,7.0,Rural,Condo,Fair,No,Semi-Furnished,16.6,0,3,4.9,1,370775
+590,3867.0,2,1,2,1984,40.0,Downtown,Condo,Excellent,No,Furnished,28.5,0,2,9.7,0,833399
+591,3895.0,4,3,3,1998,26.0,Uptown,Apartment,Good,No,Semi-Furnished,5.8,0,0,9.6,0,712254
+592,1313.0,1,1,1,2014,10.0,Downtown,Apartment,Excellent,Yes,Furnished,1.2,4,2,8.0,1,333381
+593,1345.0,3,2,3,2012,12.0,Downtown,Condo,Good,Yes,Unfurnished,1.7,0,0,9.4,1,342198
+594,1664.0,6,5,2,2018,6.0,Uptown,Bungalow,Excellent,No,Unfurnished,17.8,3,0,7.4,0,487078
+595,2267.0,6,5,1,1990,34.0,Waterfront,Bungalow,Good,Yes,Unfurnished,2.3,5,3,9.1,0,715503
+596,854.0,5,5,3,1984,40.0,Downtown,Villa,Good,Yes,Furnished,28.8,3,0,3.1,0,418861
+597,,5,5,1,1983,,Uptown,Townhouse,Excellent,Yes,Semi-Furnished,,4,1,,1,820777
+598,2524.0,1,1,1,2011,13.0,City Center,Bungalow,Good,Yes,Unfurnished,9.5,1,3,7.8,0,557420
+599,,4,3,2,2013,,Rural,Apartment,Good,Yes,Furnished,,3,1,,1,339962
+600,4332.0,2,2,1,1985,39.0,Rural,Bungalow,Good,Yes,Furnished,7.0,5,2,8.5,1,442100
+601,4775.0,4,3,3,1984,40.0,Downtown,Villa,Excellent,No,Semi-Furnished,7.7,2,2,8.9,1,2013401
+602,565.0,4,3,1,2011,13.0,Waterfront,Villa,Good,Yes,Unfurnished,19.4,5,0,3.7,0,392241
+603,4766.0,4,3,1,1973,51.0,Waterfront,Townhouse,Fair,Yes,Furnished,8.6,3,0,8.4,1,1342809
+604,4590.0,1,1,3,1996,28.0,City Center,Bungalow,Excellent,No,Semi-Furnished,6.9,2,1,2.4,1,1260531
+605,3021.0,1,1,2,1992,32.0,Downtown,Apartment,Excellent,Yes,Unfurnished,8.0,4,1,4.0,0,715660
+606,3081.0,2,1,2,1998,26.0,Rural,Apartment,Good,Yes,Semi-Furnished,15.0,5,1,5.7,0,314599
+607,1890.0,4,3,3,2010,14.0,Waterfront,Condo,Poor,No,Semi-Furnished,29.0,1,2,3.0,1,380323
+608,1630.0,1,1,3,2022,2.0,Downtown,Apartment,Good,Yes,Furnished,25.1,2,1,6.2,0,268881
+609,2986.0,2,2,2,2021,3.0,Waterfront,Townhouse,Good,Yes,Furnished,8.9,2,3,6.2,1,975119
+610,,6,6,1,1978,,Uptown,Townhouse,Good,Yes,Furnished,,5,3,,1,430820
+611,726.0,2,1,3,2022,2.0,Waterfront,Apartment,Good,Yes,Semi-Furnished,14.2,3,2,8.2,1,189564
+612,4015.0,4,4,1,2021,3.0,Rural,Apartment,Excellent,Yes,Furnished,29.4,2,1,6.7,1,510776
+613,2943.0,3,3,3,2012,12.0,Suburbs,Condo,Good,No,Semi-Furnished,5.6,4,1,3.9,1,547225
+614,1227.0,4,4,2,2012,12.0,City Center,Apartment,Poor,Yes,Semi-Furnished,11.0,5,0,3.1,0,258615
+615,4186.0,3,2,1,1976,48.0,City Center,Condo,Good,Yes,Furnished,22.0,4,3,8.9,0,912506
+616,4122.0,2,2,1,2022,2.0,Rural,Condo,Fair,Yes,Unfurnished,28.9,5,2,8.5,1,351959
+617,1536.0,6,5,3,2011,13.0,Waterfront,Apartment,Fair,Yes,Unfurnished,5.1,4,1,3.1,1,553549
+618,2332.0,6,5,1,1973,51.0,Downtown,Villa,Excellent,No,Unfurnished,7.2,3,0,1.3,1,1127248
+619,3240.0,1,1,3,1974,50.0,Waterfront,Villa,Poor,Yes,Semi-Furnished,7.2,5,2,8.2,1,924408
+620,992.0,6,6,2,1974,50.0,Rural,Condo,Excellent,Yes,Semi-Furnished,1.1,1,2,6.5,0,220753
+621,2048.0,5,5,1,1980,44.0,City Center,Apartment,Good,Yes,Semi-Furnished,18.3,3,3,1.9,0,554861
+622,1643.0,2,2,3,2010,14.0,Waterfront,Villa,Excellent,Yes,Furnished,20.3,4,1,6.3,0,900629
+623,4457.0,1,1,1,1997,27.0,City Center,Apartment,Excellent,Yes,Semi-Furnished,18.3,5,2,5.1,0,1087851
+624,3907.0,6,6,3,1985,39.0,Downtown,Apartment,Good,No,Furnished,2.6,3,0,8.0,1,876677
+625,1139.0,2,1,3,2010,14.0,City Center,Apartment,Good,Yes,Furnished,2.5,4,0,2.9,1,338326
+626,672.0,4,4,3,1999,25.0,City Center,Bungalow,Good,Yes,Unfurnished,6.7,0,2,5.1,1,275204
+627,4854.0,6,6,2,1973,51.0,Suburbs,Apartment,Good,Yes,Unfurnished,9.1,0,0,2.4,1,712284
+628,4459.0,3,3,1,1971,53.0,Suburbs,Bungalow,Excellent,No,Unfurnished,23.7,2,2,9.6,0,672238
+629,1016.0,2,2,2,2015,9.0,Uptown,Condo,Excellent,Yes,Furnished,5.2,1,0,8.0,0,254779
+630,1022.0,1,1,3,1972,52.0,Suburbs,Villa,Good,No,Furnished,1.8,0,2,7.6,0,204101
+631,2417.0,4,3,3,2019,5.0,City Center,Villa,Good,No,Furnished,12.1,4,2,7.2,1,980576
+632,3386.0,5,4,2,1990,34.0,Rural,Villa,Fair,No,Semi-Furnished,12.8,3,2,4.8,1,529887
+633,2664.0,4,3,2,1975,49.0,City Center,Villa,Good,Yes,Furnished,13.8,5,0,9.3,1,1058892
+634,2429.0,6,6,1,2012,12.0,Rural,Villa,Fair,Yes,Unfurnished,24.9,3,2,1.7,1,402212
+635,4445.0,3,2,3,2022,2.0,Rural,Villa,Good,No,Unfurnished,3.4,2,3,8.2,0,708242
+636,2709.0,4,3,2,1987,37.0,Suburbs,Villa,Good,No,Furnished,21.3,3,2,2.9,0,659363
+637,4283.0,5,4,3,2013,11.0,Waterfront,Condo,Good,No,Furnished,10.5,0,1,3.9,1,1319736
+638,3090.0,1,1,3,1974,50.0,Downtown,Apartment,Good,Yes,Unfurnished,9.6,3,1,5.7,0,588049
+639,4576.0,2,1,1,1978,46.0,Suburbs,Townhouse,Good,Yes,Furnished,28.0,0,3,8.0,1,686176
+640,1593.0,3,2,1,1989,35.0,Suburbs,Bungalow,Fair,Yes,Unfurnished,7.8,0,2,8.5,1,199399
+641,4380.0,5,5,1,1997,27.0,Waterfront,Townhouse,Good,No,Semi-Furnished,19.5,1,1,6.3,0,1398193
+642,2994.0,6,6,2,1995,29.0,Downtown,Townhouse,Fair,Yes,Unfurnished,8.6,2,2,4.6,1,803308
+643,3079.0,6,5,3,1987,37.0,City Center,Apartment,Fair,Yes,Semi-Furnished,15.5,4,1,9.5,1,611528
+644,2988.0,6,5,2,1988,36.0,Uptown,Apartment,Fair,No,Furnished,23.7,0,0,3.2,1,494569
+645,3285.0,3,3,2,1972,52.0,Uptown,Apartment,Poor,Yes,Furnished,26.5,5,0,8.2,0,410585
+646,3258.0,4,3,1,1978,46.0,City Center,Villa,Good,No,Semi-Furnished,25.2,2,3,6.5,1,1194309
+647,2074.0,3,3,3,2005,19.0,Suburbs,Condo,Good,Yes,Furnished,17.7,4,3,4.4,1,375629
+648,2873.0,6,5,3,2000,24.0,Downtown,Villa,Good,Yes,Semi-Furnished,7.8,5,2,1.0,1,1190498
+649,4490.0,5,4,1,2018,6.0,Suburbs,Condo,Good,Yes,Furnished,20.0,3,3,5.0,0,683577
+650,1593.0,2,1,3,1986,38.0,Rural,Condo,Good,No,Unfurnished,21.4,2,2,3.5,1,174569
+651,1689.0,2,1,1,1992,32.0,Suburbs,Townhouse,Fair,Yes,Furnished,0.8,5,0,1.9,1,301762
+652,3189.0,3,2,2,2003,21.0,Suburbs,Townhouse,Good,Yes,Unfurnished,13.5,2,0,1.7,1,583448
+653,4595.0,6,6,2,2010,14.0,City Center,Condo,Good,No,Unfurnished,25.4,2,1,4.1,1,1190959
+654,2375.0,1,1,1,2010,14.0,City Center,Condo,Excellent,Yes,Semi-Furnished,14.9,3,2,6.5,1,656359
+655,3906.0,3,2,2,1974,50.0,City Center,Villa,Good,Yes,Furnished,9.7,3,0,8.5,1,1474700
+656,2287.0,6,5,2,1984,40.0,Uptown,Villa,Excellent,Yes,Semi-Furnished,26.2,2,0,2.7,0,965467
+657,4432.0,4,3,1,2016,8.0,Rural,Townhouse,Fair,Yes,Furnished,5.1,5,2,4.8,1,494050
+658,2107.0,2,2,2,1972,52.0,City Center,Apartment,Good,No,Unfurnished,6.6,1,1,4.5,0,494552
+659,4248.0,2,2,3,1988,36.0,Downtown,Condo,Excellent,Yes,Unfurnished,20.8,0,1,5.6,1,1118177
+660,548.0,2,2,2,1997,27.0,Uptown,Villa,Excellent,Yes,Furnished,10.9,3,1,8.3,1,217437
+661,4361.0,1,1,1,1972,52.0,Waterfront,Townhouse,Good,Yes,Furnished,21.5,1,1,6.0,0,1200817
+662,2680.0,6,6,3,2007,17.0,Downtown,Villa,Good,No,Semi-Furnished,5.2,3,0,8.6,1,1060929
+663,3546.0,6,6,3,1973,51.0,Downtown,Condo,Good,Yes,Furnished,7.9,2,2,5.7,1,919009
+664,3333.0,6,6,2,1993,31.0,City Center,Condo,Excellent,Yes,Furnished,5.1,1,2,6.4,0,1170649
+665,1897.0,6,6,3,2000,24.0,Waterfront,Bungalow,Good,Yes,Furnished,28.6,5,0,4.9,1,753584
+666,4326.0,1,1,1,2014,10.0,Waterfront,Apartment,Good,Yes,Semi-Furnished,12.5,5,0,8.4,0,1059549
+667,1331.0,5,5,3,2014,10.0,Uptown,Bungalow,Good,Yes,Furnished,10.4,4,0,9.3,1,366358
+668,3197.0,3,3,2,1980,44.0,Waterfront,Townhouse,Good,Yes,Unfurnished,0.9,0,3,6.8,1,1140804
+669,3235.0,3,3,2,2006,18.0,Rural,Villa,Good,No,Semi-Furnished,5.0,0,2,8.4,1,551240
+670,581.0,6,6,3,1970,54.0,City Center,Townhouse,Excellent,Yes,Semi-Furnished,12.9,3,2,1.5,1,410523
+671,586.0,4,3,1,1978,46.0,Waterfront,Condo,Poor,No,Unfurnished,2.5,0,2,9.2,1,150384
+672,2563.0,2,2,1,1986,38.0,Uptown,Bungalow,Good,No,Unfurnished,15.6,4,1,2.7,0,491910
+673,1321.0,1,1,2,1970,54.0,Rural,Bungalow,Good,Yes,Unfurnished,13.9,5,0,3.3,1,134962
+674,662.0,4,3,2,1972,52.0,Suburbs,Bungalow,Excellent,Yes,Furnished,23.1,1,0,1.5,1,165346
+675,4239.0,4,3,1,2016,8.0,Suburbs,Townhouse,Good,Yes,Unfurnished,20.0,1,0,9.7,1,737177
+676,2897.0,6,6,3,1995,29.0,Rural,Condo,Excellent,No,Furnished,13.7,5,3,8.7,1,450297
+677,,1,1,3,2022,,Uptown,Villa,Good,Yes,Semi-Furnished,,2,2,,1,683235
+678,,3,3,3,2000,,Rural,Villa,Poor,Yes,Semi-Furnished,,5,0,,1,405869
+679,4035.0,2,1,3,1995,29.0,City Center,Townhouse,Good,Yes,Unfurnished,21.4,1,3,5.3,0,1030765
+680,3946.0,3,2,1,1992,32.0,City Center,Bungalow,Excellent,No,Furnished,5.0,3,0,9.3,1,1061095
+681,3290.0,4,3,2,1999,25.0,Suburbs,Apartment,Excellent,No,Unfurnished,27.5,4,1,9.7,1,612419
+682,3207.0,2,1,2,1979,45.0,Waterfront,Townhouse,Good,Yes,Unfurnished,2.4,5,2,5.5,0,1087651
+683,4433.0,5,5,3,1977,47.0,Uptown,Townhouse,Excellent,No,Furnished,2.1,2,3,2.6,1,1293164
+684,3885.0,4,4,1,2013,11.0,Suburbs,Condo,Excellent,Yes,Unfurnished,6.0,3,0,6.9,1,721493
+685,1422.0,3,3,1,1994,30.0,Waterfront,Villa,Fair,Yes,Semi-Furnished,27.3,5,2,9.8,1,472380
+686,2675.0,3,2,3,1991,33.0,Waterfront,Townhouse,Good,No,Unfurnished,15.8,3,3,8.8,1,877926
+687,2082.0,6,5,3,1984,40.0,City Center,Townhouse,Good,Yes,Furnished,23.7,5,2,8.8,1,691932
+688,1064.0,3,3,3,2010,14.0,Downtown,Bungalow,Poor,Yes,Furnished,7.2,3,2,9.4,1,185444
+689,3758.0,1,1,2,1979,45.0,Downtown,Bungalow,Excellent,Yes,Semi-Furnished,15.0,0,1,9.0,1,876052
+690,3097.0,4,3,3,1989,35.0,Rural,Apartment,Poor,No,Furnished,11.1,3,2,8.0,0,218557
+691,3000.0,2,2,2,2010,14.0,City Center,Condo,Good,No,Furnished,24.9,0,3,7.5,1,661349
+692,1487.0,3,3,1,2016,8.0,Waterfront,Apartment,Fair,No,Semi-Furnished,1.2,1,2,3.4,1,385284
+693,,6,5,1,1992,,Uptown,Bungalow,Good,No,Unfurnished,,0,3,,1,928336
+694,723.0,6,5,2,2022,2.0,Downtown,Villa,Fair,Yes,Semi-Furnished,5.0,3,2,5.7,1,446802
+695,850.0,3,2,2,2022,2.0,Waterfront,Bungalow,Poor,Yes,Unfurnished,25.8,4,0,8.8,0,149255
+696,2428.0,1,1,2,1970,54.0,Downtown,Condo,Good,Yes,Semi-Furnished,14.3,4,1,5.4,0,490441
+697,848.0,6,5,2,1971,53.0,Downtown,Bungalow,Poor,Yes,Unfurnished,12.4,1,0,2.1,1,215750
+698,4777.0,2,2,3,1988,36.0,Downtown,Condo,Good,Yes,Semi-Furnished,13.8,3,1,1.0,1,1037454
+699,1517.0,4,4,1,1983,41.0,Uptown,Condo,Good,No,Unfurnished,29.2,0,3,7.1,1,287441
+700,2726.0,5,4,3,1977,47.0,City Center,Condo,Good,Yes,Semi-Furnished,25.6,4,1,5.9,1,711207
+701,4624.0,1,1,2,2007,17.0,Uptown,Condo,Good,Yes,Unfurnished,21.3,5,2,4.0,0,862886
+702,2919.0,6,5,3,1981,43.0,Suburbs,Condo,Excellent,Yes,Semi-Furnished,9.1,2,2,2.5,0,670960
+703,2393.0,4,3,3,1995,29.0,Waterfront,Villa,Good,Yes,Furnished,5.4,3,0,5.2,1,1173775
+704,3540.0,5,5,1,1996,28.0,City Center,Apartment,Good,No,Unfurnished,27.7,5,1,1.9,0,871301
+705,2568.0,3,3,3,1998,26.0,City Center,Townhouse,Fair,Yes,Semi-Furnished,13.0,5,3,4.0,1,645627
+706,1625.0,3,2,1,1984,40.0,City Center,Apartment,Fair,Yes,Unfurnished,8.7,3,3,4.4,0,349457
+707,3617.0,2,1,2,2015,9.0,City Center,Condo,Good,No,Unfurnished,14.4,2,2,5.2,1,938602
+708,4661.0,5,4,3,2022,2.0,Uptown,Villa,Good,Yes,Semi-Furnished,27.6,4,3,5.2,0,1497384
+709,4542.0,3,2,2,1970,54.0,City Center,Bungalow,Good,Yes,Unfurnished,11.9,2,2,3.3,0,1101522
+710,4933.0,3,2,1,2012,12.0,Rural,Villa,Excellent,Yes,Semi-Furnished,17.1,1,2,8.7,1,976559
+711,2670.0,6,5,2,1997,27.0,Waterfront,Condo,Excellent,Yes,Furnished,24.2,0,2,4.2,1,1014561
+712,946.0,2,2,2,1972,52.0,City Center,Villa,Good,No,Unfurnished,13.1,0,0,3.1,0,328931
+713,3158.0,4,4,1,2020,4.0,Waterfront,Villa,Good,No,Furnished,7.4,5,0,2.6,1,1356065
+714,3862.0,3,3,2,1987,37.0,Rural,Condo,Poor,Yes,Unfurnished,29.8,4,2,3.9,0,249960
+715,3218.0,1,1,2,2021,3.0,Rural,Villa,Good,No,Unfurnished,28.7,2,2,1.6,1,479586
+716,3983.0,1,1,2,2003,21.0,Waterfront,Townhouse,Good,Yes,Unfurnished,25.4,5,2,1.3,0,1207141
+717,3444.0,4,4,3,2001,23.0,Downtown,Townhouse,Good,Yes,Semi-Furnished,20.8,3,3,6.4,0,867779
+718,4876.0,5,5,2,1998,26.0,Suburbs,Villa,Excellent,Yes,Furnished,9.2,5,2,6.6,1,1556438
+719,1095.0,2,1,1,1994,30.0,Downtown,Bungalow,Good,Yes,Unfurnished,27.4,3,2,5.8,0,169073
+720,2486.0,6,6,3,1995,29.0,Downtown,Condo,Good,Yes,Semi-Furnished,8.6,3,1,7.9,1,718620
+721,3250.0,1,1,3,2008,16.0,Uptown,Townhouse,Good,No,Unfurnished,24.1,1,1,1.4,0,721732
+722,1574.0,1,1,1,1977,47.0,Downtown,Bungalow,Good,No,Semi-Furnished,27.6,1,1,9.4,1,203849
+723,4469.0,4,3,2,1988,36.0,City Center,Villa,Poor,Yes,Unfurnished,18.3,3,1,1.9,0,1261726
+724,4805.0,5,4,3,2016,8.0,Uptown,Bungalow,Fair,Yes,Furnished,24.2,4,2,7.1,0,825992
+725,4721.0,5,4,3,2011,13.0,Uptown,Apartment,Good,Yes,Furnished,23.9,1,1,2.2,0,935212
+726,4080.0,4,4,3,1991,33.0,Rural,Townhouse,Good,Yes,Unfurnished,6.2,1,3,8.9,1,564108
+727,3507.0,1,1,2,1998,26.0,Downtown,Villa,Good,Yes,Semi-Furnished,20.2,0,3,5.6,1,1074120
+728,,2,2,3,2002,,Rural,Condo,Excellent,Yes,Unfurnished,,5,1,,1,254611
+729,1080.0,1,1,1,2007,17.0,Waterfront,Villa,Good,No,Semi-Furnished,15.5,0,0,6.6,1,334145
+730,3324.0,5,5,2,2014,10.0,Suburbs,Condo,Excellent,Yes,Unfurnished,5.3,4,3,1.1,1,790698
+731,4501.0,6,6,1,2015,9.0,Uptown,Villa,Good,Yes,Semi-Furnished,12.8,1,3,8.0,1,1641439
+732,1711.0,1,1,1,2004,20.0,Waterfront,Bungalow,Good,Yes,Furnished,25.1,1,1,6.9,0,345535
+733,729.0,2,2,3,2012,12.0,Waterfront,Bungalow,Excellent,Yes,Unfurnished,29.6,2,1,2.9,0,225203
+734,4784.0,3,2,3,1972,52.0,City Center,Bungalow,Poor,Yes,Furnished,9.9,4,2,4.4,1,838802
+735,3685.0,1,1,3,1988,36.0,Suburbs,Apartment,Poor,No,Furnished,16.2,5,3,1.1,1,360022
+736,1001.0,4,3,1,1979,45.0,Waterfront,Condo,Fair,Yes,Unfurnished,15.6,5,1,7.2,0,261881
+737,2632.0,3,2,2,1996,28.0,Waterfront,Bungalow,Good,No,Unfurnished,28.7,5,1,3.9,1,692743
+738,548.0,4,4,3,1984,40.0,Suburbs,Apartment,Fair,Yes,Semi-Furnished,14.6,4,2,6.1,1,111035
+739,4066.0,4,3,3,1980,44.0,Suburbs,Condo,Excellent,Yes,Semi-Furnished,21.1,2,3,9.6,1,722011
+740,3555.0,4,3,1,2016,8.0,Waterfront,Villa,Fair,Yes,Furnished,27.7,2,1,3.7,0,1387209
+741,1188.0,1,1,2,1995,29.0,Suburbs,Apartment,Excellent,No,Semi-Furnished,11.5,0,2,9.9,1,153509
+742,886.0,5,4,1,1993,31.0,Waterfront,Townhouse,Fair,Yes,Semi-Furnished,27.1,4,1,6.7,0,304410
+743,1469.0,3,2,3,1982,42.0,Waterfront,Apartment,Good,No,Unfurnished,27.6,4,0,3.2,0,334498
+744,3960.0,2,1,1,2001,23.0,City Center,Apartment,Fair,Yes,Semi-Furnished,28.0,2,0,4.9,1,725659
+745,1505.0,5,4,3,2006,18.0,Downtown,Condo,Poor,No,Furnished,8.5,3,1,7.7,0,309555
+746,3552.0,1,1,2,1973,51.0,Waterfront,Villa,Excellent,Yes,Semi-Furnished,12.3,3,3,5.0,0,1653838
+747,3917.0,4,4,1,1982,42.0,Rural,Townhouse,Good,No,Furnished,26.2,0,0,1.6,0,454081
+748,2802.0,2,1,3,1978,46.0,Uptown,Bungalow,Poor,Yes,Unfurnished,11.1,3,2,2.5,1,361311
+749,2783.0,3,2,3,2018,6.0,Downtown,Bungalow,Good,No,Furnished,18.2,3,1,8.1,0,547905
+750,2107.0,5,5,3,2003,21.0,Downtown,Apartment,Fair,Yes,Semi-Furnished,4.0,3,2,6.8,0,441052
+751,4866.0,6,6,3,2006,18.0,Downtown,Condo,Good,Yes,Unfurnished,2.2,1,0,6.1,1,1156036
+752,622.0,5,5,1,2017,7.0,City Center,Condo,Good,Yes,Semi-Furnished,12.7,0,3,2.5,1,299096
+753,1780.0,2,2,3,1976,48.0,Waterfront,Bungalow,Good,No,Unfurnished,17.6,2,2,8.5,1,428811
+754,4227.0,1,1,1,1970,54.0,City Center,Townhouse,Excellent,Yes,Unfurnished,12.1,3,0,9.6,0,1270774
+755,758.0,3,2,3,1981,43.0,Waterfront,Villa,Fair,No,Semi-Furnished,17.5,5,0,1.4,0,345116
+756,1447.0,2,2,1,1990,34.0,City Center,Townhouse,Good,Yes,Semi-Furnished,15.7,1,0,1.7,1,399285
+757,1024.0,4,4,1,1980,44.0,City Center,Villa,Good,Yes,Unfurnished,20.7,3,2,9.0,0,413759
+758,1387.0,3,3,3,2013,11.0,Uptown,Bungalow,Good,Yes,Unfurnished,19.7,1,0,8.3,1,286521
+759,707.0,5,5,3,2020,4.0,Rural,Villa,Good,No,Semi-Furnished,13.0,0,1,6.6,1,194270
+760,3882.0,2,1,3,2013,11.0,City Center,Condo,Fair,No,Furnished,13.0,5,0,9.5,0,777402
+761,3294.0,5,5,3,2013,11.0,Uptown,Apartment,Poor,No,Semi-Furnished,4.7,5,1,6.8,1,490634
+762,648.0,5,5,2,1983,41.0,Suburbs,Apartment,Good,Yes,Unfurnished,15.6,5,3,2.9,0,169404
+763,937.0,5,5,3,2003,21.0,Rural,Bungalow,Fair,No,Semi-Furnished,17.8,3,1,7.6,1,117325
+764,2702.0,1,1,3,2003,21.0,City Center,Condo,Fair,No,Furnished,14.6,1,3,6.8,1,559195
+765,4249.0,5,4,3,1994,30.0,Downtown,Townhouse,Good,Yes,Semi-Furnished,10.1,5,3,9.9,1,1013674
+766,,4,3,1,1973,,Suburbs,Condo,Poor,No,Unfurnished,,4,1,,0,419621
+767,4401.0,4,4,3,2021,3.0,Suburbs,Apartment,Excellent,No,Semi-Furnished,2.7,4,3,6.4,0,791524
+768,4953.0,3,3,1,1995,29.0,Uptown,Apartment,Excellent,No,Unfurnished,27.5,1,1,8.0,0,999179
+769,3745.0,6,6,1,1985,39.0,Suburbs,Condo,Fair,No,Unfurnished,1.1,3,2,4.1,0,574026
+770,3323.0,5,4,1,1979,45.0,Rural,Condo,Good,Yes,Semi-Furnished,28.9,3,3,4.4,1,392459
+771,3770.0,5,4,1,2014,10.0,City Center,Apartment,Fair,Yes,Unfurnished,14.1,0,1,9.0,1,735190
+772,985.0,2,2,2,1971,53.0,City Center,Townhouse,Fair,No,Unfurnished,12.7,0,3,4.6,1,204659
+773,699.0,1,1,3,2004,20.0,Downtown,Bungalow,Excellent,Yes,Furnished,8.1,5,0,6.6,1,204902
+774,4966.0,6,5,1,1988,36.0,Uptown,Bungalow,Fair,No,Furnished,0.8,2,1,9.0,1,805285
+775,2482.0,3,3,3,1975,49.0,Downtown,Condo,Good,No,Furnished,8.6,0,0,2.9,1,574417
+776,1971.0,6,6,1,1988,36.0,Suburbs,Bungalow,Good,No,Furnished,3.7,3,3,9.8,0,349382
+777,4843.0,5,5,2,2022,2.0,Downtown,Apartment,Good,No,Unfurnished,20.0,2,3,7.3,1,951501
+778,2811.0,2,1,1,2021,3.0,Rural,Apartment,Poor,Yes,Semi-Furnished,9.9,0,2,5.5,1,178690
+779,3873.0,1,1,3,2020,4.0,City Center,Condo,Excellent,Yes,Unfurnished,23.1,1,1,4.9,1,1144936
+780,2578.0,3,3,3,1977,47.0,Suburbs,Condo,Good,Yes,Unfurnished,6.6,4,0,9.6,1,430995
+781,2021.0,6,6,2,1983,41.0,Downtown,Condo,Good,Yes,Unfurnished,27.1,0,2,2.9,1,520679
+782,1104.0,3,3,3,1979,45.0,Uptown,Townhouse,Fair,Yes,Semi-Furnished,15.9,0,3,3.8,0,231576
+783,4348.0,5,4,3,1972,52.0,Rural,Bungalow,Good,Yes,Furnished,3.9,1,3,3.8,1,470364
+784,3842.0,3,2,1,2007,17.0,Rural,Condo,Excellent,No,Unfurnished,12.3,3,2,3.6,0,493594
+785,1917.0,2,1,3,1998,26.0,Downtown,Villa,Good,No,Unfurnished,6.6,5,0,5.2,1,658162
+786,4375.0,3,3,1,1984,40.0,City Center,Villa,Good,Yes,Furnished,6.4,1,3,9.9,1,1639264
+787,3433.0,4,3,2,1992,32.0,Downtown,Apartment,Fair,Yes,Unfurnished,15.4,5,3,9.0,1,612772
+788,1048.0,2,2,3,1992,32.0,Suburbs,Bungalow,Good,No,Semi-Furnished,20.3,0,1,4.0,1,132744
+789,1338.0,6,5,1,1987,37.0,Downtown,Condo,Excellent,Yes,Unfurnished,27.4,3,2,4.8,1,466331
+790,4315.0,1,1,3,2015,9.0,Rural,Villa,Poor,Yes,Unfurnished,15.3,2,3,7.0,0,429917
+791,1347.0,1,1,1,1988,36.0,Downtown,Bungalow,Excellent,Yes,Furnished,29.0,0,0,1.2,0,262907
+792,4754.0,5,4,2,1997,27.0,City Center,Apartment,Poor,Yes,Unfurnished,28.3,1,1,8.4,1,747338
+793,4968.0,5,4,1,1995,29.0,Uptown,Townhouse,Good,Yes,Unfurnished,26.0,2,2,8.9,0,1165865
+794,2772.0,4,4,3,1979,45.0,Waterfront,Bungalow,Fair,No,Semi-Furnished,15.2,4,0,8.7,0,627944
+795,3820.0,6,6,1,2016,8.0,Downtown,Bungalow,Good,Yes,Furnished,4.7,2,3,4.4,0,971493
+796,3058.0,1,1,3,1973,51.0,City Center,Townhouse,Excellent,Yes,Furnished,6.9,1,2,5.2,1,914017
+797,4811.0,1,1,2,1971,53.0,City Center,Bungalow,Fair,Yes,Semi-Furnished,19.6,2,2,1.1,0,912500
+798,2496.0,1,1,1,1972,52.0,Uptown,Apartment,Fair,Yes,Unfurnished,12.9,1,0,4.6,1,317250
+799,4173.0,1,1,3,1976,48.0,Rural,Apartment,Fair,No,Furnished,4.8,0,2,5.1,1,345523
+800,2064.0,3,3,3,1985,39.0,City Center,Townhouse,Excellent,No,Furnished,14.6,3,0,9.2,1,745895
+801,4518.0,6,6,3,2000,24.0,City Center,Condo,Fair,No,Unfurnished,1.0,4,3,9.0,0,1040435
+802,2340.0,2,2,1,1979,45.0,City Center,Villa,Fair,Yes,Unfurnished,22.1,3,1,9.7,1,668091
+803,3791.0,2,2,1,1988,36.0,City Center,Condo,Good,No,Furnished,2.7,3,0,9.0,1,944096
+804,3387.0,4,3,1,1997,27.0,Suburbs,Bungalow,Fair,No,Unfurnished,19.1,3,1,1.1,1,415621
+805,1226.0,3,2,2,1986,38.0,Suburbs,Villa,Fair,No,Furnished,23.9,1,2,6.8,1,210963
+806,1744.0,1,1,3,1997,27.0,Rural,Townhouse,Good,Yes,Unfurnished,4.4,1,0,1.6,1,217126
+807,3960.0,1,1,3,1988,36.0,Downtown,Townhouse,Excellent,Yes,Unfurnished,15.8,4,3,3.5,0,1226512
+808,4218.0,5,4,2,2006,18.0,City Center,Villa,Good,Yes,Semi-Furnished,23.5,1,0,6.2,1,1747390
+809,1565.0,5,5,2,1992,32.0,Uptown,Apartment,Excellent,No,Unfurnished,8.2,5,0,7.3,0,434890
+810,782.0,4,4,1,1989,35.0,Downtown,Villa,Good,Yes,Semi-Furnished,5.3,1,0,6.9,0,378760
+811,1581.0,1,1,1,1982,42.0,Uptown,Bungalow,Good,Yes,Unfurnished,10.4,1,1,1.4,1,300466
+812,4385.0,4,4,1,1982,42.0,Downtown,Apartment,Excellent,No,Furnished,16.9,1,1,1.9,1,1094998
+813,3381.0,3,2,1,2012,12.0,Rural,Townhouse,Good,No,Furnished,17.5,0,2,2.2,0,381752
+814,3084.0,2,1,1,1980,44.0,City Center,Villa,Excellent,No,Unfurnished,4.4,4,2,1.8,1,1500718
+815,3470.0,1,1,1,2017,7.0,City Center,Condo,Fair,Yes,Unfurnished,14.0,5,2,2.6,1,708301
+816,1652.0,6,6,2,1984,40.0,Waterfront,Condo,Poor,No,Furnished,8.4,1,2,7.2,0,404802
+817,3997.0,3,2,2,1986,38.0,Uptown,Bungalow,Excellent,Yes,Unfurnished,25.3,4,0,8.5,1,913839
+818,1447.0,1,1,2,2019,5.0,Downtown,Condo,Poor,Yes,Semi-Furnished,9.8,2,1,4.7,0,226455
+819,2217.0,6,6,3,1997,27.0,Downtown,Villa,Good,Yes,Semi-Furnished,25.2,0,1,7.2,0,851169
+820,566.0,5,5,3,1988,36.0,Suburbs,Villa,Good,Yes,Semi-Furnished,13.1,1,1,2.8,0,272738
+821,,4,4,1,1973,,Waterfront,Condo,Excellent,Yes,Semi-Furnished,,5,1,,0,378233
+822,813.0,5,5,2,1991,33.0,Suburbs,Villa,Good,No,Semi-Furnished,15.5,0,2,4.1,0,299895
+823,3897.0,2,1,3,1991,33.0,Suburbs,Bungalow,Fair,Yes,Unfurnished,18.8,5,0,8.6,0,453516
+824,1064.0,5,5,3,2006,18.0,Suburbs,Apartment,Fair,No,Unfurnished,12.2,0,1,9.5,1,172278
+825,2101.0,1,1,2,2008,16.0,Uptown,Bungalow,Excellent,Yes,Semi-Furnished,23.2,2,3,8.8,1,460917
+826,1325.0,6,6,3,2003,21.0,Uptown,Bungalow,Excellent,Yes,Unfurnished,13.0,4,0,1.6,1,487221
+827,4170.0,5,5,3,2002,22.0,Rural,Villa,Good,Yes,Unfurnished,14.0,0,3,6.9,1,782419
+828,1525.0,1,1,2,2013,11.0,Rural,Apartment,Good,Yes,Semi-Furnished,15.8,3,0,2.1,0,147865
+829,2751.0,2,1,3,2011,13.0,Suburbs,Villa,Excellent,Yes,Unfurnished,25.0,2,0,1.1,1,742714
+830,1304.0,6,6,2,2009,15.0,Waterfront,Townhouse,Good,Yes,Unfurnished,20.0,3,0,1.5,1,619695
+831,2951.0,5,5,3,2002,22.0,Downtown,Villa,Fair,Yes,Unfurnished,10.8,2,3,9.2,0,956775
+832,1891.0,4,3,2,1981,43.0,Uptown,Villa,Poor,Yes,Semi-Furnished,20.3,3,1,9.2,0,429908
+833,1735.0,4,4,3,1971,53.0,Waterfront,Villa,Good,Yes,Unfurnished,19.5,3,1,3.0,1,870333
+834,4532.0,6,5,3,1997,27.0,City Center,Apartment,Poor,No,Furnished,28.0,5,3,5.9,1,699956
+835,3780.0,4,3,2,1979,45.0,Uptown,Villa,Good,Yes,Furnished,25.3,0,1,9.6,1,1145813
+836,4049.0,5,4,3,1991,33.0,Uptown,Apartment,Good,No,Semi-Furnished,19.6,0,2,5.5,0,757012
+837,4700.0,5,4,2,1986,38.0,Rural,Condo,Excellent,No,Furnished,10.6,2,1,4.5,0,610986
+838,4641.0,6,6,2,1995,29.0,Downtown,Townhouse,Good,No,Semi-Furnished,23.5,4,2,5.3,1,1224276
+839,,5,5,3,1972,,Downtown,Apartment,Poor,No,Furnished,,5,2,,1,314737
+840,2336.0,1,1,1,1976,48.0,City Center,Condo,Good,Yes,Furnished,29.6,0,2,5.3,0,457753
+841,3392.0,2,1,3,2013,11.0,City Center,Apartment,Good,No,Furnished,7.8,0,3,8.0,0,766346
+842,2996.0,4,4,1,1977,47.0,Uptown,Apartment,Good,No,Semi-Furnished,2.8,5,1,4.9,1,623304
+843,3083.0,1,1,1,1989,35.0,Suburbs,Townhouse,Excellent,Yes,Semi-Furnished,2.6,1,1,3.3,1,645346
+844,3058.0,6,5,3,1981,43.0,Rural,Bungalow,Fair,Yes,Unfurnished,19.4,5,3,3.9,0,308810
+845,4118.0,4,3,1,2004,20.0,Rural,Bungalow,Good,Yes,Semi-Furnished,28.2,0,3,1.7,1,452366
+846,2059.0,1,1,2,1986,38.0,Uptown,Apartment,Good,No,Furnished,0.6,4,1,5.5,1,391085
+847,2007.0,5,4,2,1997,27.0,Waterfront,Villa,Good,No,Furnished,21.9,1,3,2.3,1,1017681
+848,4571.0,6,6,1,2010,14.0,Suburbs,Condo,Good,Yes,Semi-Furnished,19.9,3,3,8.3,0,757574
+849,2563.0,6,6,2,1979,45.0,Uptown,Villa,Excellent,Yes,Semi-Furnished,22.1,5,2,4.8,0,1162685
+850,,4,4,3,1991,,Suburbs,Villa,Good,Yes,Semi-Furnished,,3,3,,1,1050710
+851,2500.0,5,4,2,2007,17.0,Suburbs,Apartment,Excellent,Yes,Unfurnished,24.7,1,2,9.6,0,421991
+852,1794.0,4,3,1,2002,22.0,Suburbs,Apartment,Fair,No,Furnished,1.8,1,0,8.6,1,240205
+853,4565.0,3,3,3,1991,33.0,Uptown,Apartment,Fair,Yes,Unfurnished,22.8,1,2,9.6,1,669216
+854,3252.0,1,1,2,2013,11.0,Rural,Apartment,Fair,Yes,Unfurnished,8.4,2,2,6.1,0,237327
+855,2253.0,3,3,3,2006,18.0,Rural,Bungalow,Good,Yes,Furnished,14.6,5,3,2.5,1,285456
+856,,1,1,1,1982,,Suburbs,Apartment,Good,No,Furnished,,4,1,,1,671863
+857,2103.0,2,1,2,1996,28.0,Waterfront,Bungalow,Excellent,Yes,Semi-Furnished,8.5,4,0,8.8,1,716440
+858,1822.0,6,6,3,1984,40.0,Downtown,Bungalow,Fair,No,Semi-Furnished,6.0,3,0,8.8,0,419525
+859,2941.0,4,4,3,1991,33.0,Uptown,Apartment,Good,Yes,Unfurnished,20.6,3,0,7.2,1,559254
+860,1598.0,2,1,2,1999,25.0,Downtown,Townhouse,Good,Yes,Semi-Furnished,16.2,3,1,6.6,1,360435
+861,2005.0,2,2,3,2012,12.0,Waterfront,Condo,Good,Yes,Semi-Furnished,15.7,5,0,1.1,1,643722
+862,1626.0,6,5,3,2009,15.0,Uptown,Villa,Excellent,Yes,Furnished,8.1,0,0,7.7,1,869446
+863,796.0,6,5,1,2006,18.0,Suburbs,Bungalow,Good,Yes,Furnished,1.5,3,1,1.8,1,242524
+864,3549.0,1,1,1,2003,21.0,Rural,Condo,Excellent,No,Semi-Furnished,12.6,1,0,3.3,1,495125
+865,2725.0,3,3,1,2013,11.0,Downtown,Townhouse,Fair,No,Furnished,3.6,3,3,6.0,1,564188
+866,,5,4,1,2003,,City Center,Villa,Good,No,Semi-Furnished,,1,3,,0,1839134
+867,4287.0,1,1,1,2017,7.0,City Center,Villa,Excellent,Yes,Furnished,1.7,2,2,1.1,1,1981901
+868,2596.0,5,4,1,2022,2.0,Waterfront,Bungalow,Good,No,Furnished,13.2,0,2,8.4,1,767018
+869,4109.0,2,1,2,2004,20.0,Suburbs,Apartment,Excellent,Yes,Furnished,2.0,0,2,8.9,0,657637
+870,2708.0,5,4,1,2011,13.0,Downtown,Townhouse,Good,Yes,Furnished,3.3,5,3,7.1,0,778896
+871,675.0,3,3,3,1988,36.0,Suburbs,Bungalow,Fair,Yes,Semi-Furnished,19.9,5,3,5.9,1,109599
+872,3002.0,1,1,2,1977,47.0,Downtown,Townhouse,Excellent,Yes,Unfurnished,19.6,4,3,9.6,1,814731
+873,4499.0,6,5,3,2008,16.0,Waterfront,Apartment,Fair,No,Furnished,1.5,2,2,2.1,1,1212382
+874,2167.0,3,2,1,2002,22.0,Waterfront,Apartment,Excellent,Yes,Semi-Furnished,0.5,5,2,7.6,0,716076
+875,4871.0,3,3,1,2013,11.0,City Center,Bungalow,Excellent,Yes,Semi-Furnished,2.8,1,2,2.2,0,1338764
+876,3045.0,1,1,3,1997,27.0,Suburbs,Apartment,Fair,No,Furnished,23.0,2,2,4.4,0,329239
+877,1175.0,6,5,3,2006,18.0,Uptown,Condo,Good,Yes,Unfurnished,17.7,0,2,6.3,1,358117
+878,2323.0,3,2,3,2017,7.0,City Center,Villa,Excellent,Yes,Furnished,1.6,1,2,7.6,1,1188025
+879,1856.0,6,6,2,1994,30.0,Suburbs,Bungalow,Good,Yes,Semi-Furnished,14.9,2,3,1.0,0,385834
+880,3572.0,4,4,1,2005,19.0,City Center,Townhouse,Good,No,Unfurnished,21.5,0,1,3.3,0,1067040
+881,3759.0,4,4,3,1986,38.0,Uptown,Condo,Fair,No,Semi-Furnished,26.1,5,1,5.8,1,689979
+882,1046.0,4,4,1,1993,31.0,Rural,Bungalow,Good,Yes,Furnished,28.1,1,2,5.8,1,124245
+883,2583.0,5,4,3,1990,34.0,Rural,Apartment,Fair,Yes,Unfurnished,10.2,1,1,6.7,0,255754
+884,2540.0,3,3,1,1971,53.0,Rural,Apartment,Fair,Yes,Semi-Furnished,4.5,0,1,3.7,1,230286
+885,2252.0,1,1,2,2000,24.0,Rural,Apartment,Good,No,Semi-Furnished,7.5,1,3,5.9,0,193990
+886,2115.0,1,1,1,2013,11.0,Downtown,Apartment,Poor,Yes,Semi-Furnished,23.4,5,2,2.7,1,300012
+887,2349.0,5,5,3,2002,22.0,Rural,Townhouse,Good,Yes,Furnished,29.2,5,2,2.7,1,338332
+888,3142.0,1,1,1,1999,25.0,Uptown,Condo,Poor,Yes,Unfurnished,14.3,5,1,6.2,1,406083
+889,2100.0,4,4,2,1981,43.0,Waterfront,Villa,Excellent,Yes,Furnished,9.5,0,2,7.2,0,1099699
+890,3896.0,3,3,2,2013,11.0,Waterfront,Townhouse,Good,Yes,Furnished,13.2,3,2,2.1,0,1216793
+891,4902.0,1,1,1,1981,43.0,Downtown,Townhouse,Good,No,Furnished,9.5,3,2,2.1,1,1056932
+892,4105.0,1,1,3,2020,4.0,Rural,Villa,Good,Yes,Unfurnished,8.1,1,2,6.1,0,679445
+893,4299.0,2,1,2,2018,6.0,Rural,Villa,Good,Yes,Furnished,18.0,5,1,3.4,1,702804
+894,,2,2,2,2021,,Rural,Apartment,Fair,No,Furnished,,1,0,,1,118598
+895,1632.0,2,1,1,1993,31.0,City Center,Townhouse,Excellent,No,Furnished,8.2,0,1,4.6,1,548814
+896,2615.0,3,3,2,1993,31.0,Suburbs,Bungalow,Excellent,Yes,Furnished,20.0,1,3,2.6,1,510556
+897,2839.0,4,3,2,1980,44.0,City Center,Villa,Fair,Yes,Semi-Furnished,1.4,4,0,1.0,1,1100847
+898,3239.0,6,6,3,1982,42.0,Suburbs,Villa,Good,Yes,Furnished,3.0,3,0,8.7,1,922144
+899,4776.0,4,3,3,1996,28.0,Rural,Condo,Poor,No,Semi-Furnished,9.2,1,0,7.4,0,367108
+900,1987.0,4,3,3,1977,47.0,Rural,Bungalow,Fair,Yes,Furnished,26.4,1,1,7.2,0,172430
+901,2057.0,3,3,1,1979,45.0,City Center,Bungalow,Poor,No,Unfurnished,23.1,2,3,5.9,0,324419
+902,2613.0,3,2,2,1977,47.0,City Center,Villa,Fair,No,Semi-Furnished,1.2,1,1,7.3,0,797848
+903,1544.0,2,1,1,1989,35.0,Suburbs,Apartment,Good,Yes,Semi-Furnished,15.3,4,3,9.4,1,198274
+904,2931.0,1,1,2,1977,47.0,Waterfront,Condo,Excellent,Yes,Semi-Furnished,8.6,3,1,7.0,1,900437
+905,2082.0,5,5,2,1978,46.0,Suburbs,Bungalow,Fair,Yes,Semi-Furnished,19.6,2,1,3.4,1,331257
+906,1808.0,5,5,2,1976,48.0,City Center,Villa,Good,Yes,Unfurnished,21.8,0,1,6.1,1,805976
+907,1101.0,6,6,3,1983,41.0,Uptown,Bungalow,Excellent,Yes,Furnished,26.0,0,0,5.0,1,402960
+908,2120.0,1,1,1,1997,27.0,City Center,Condo,Good,No,Semi-Furnished,14.5,3,1,6.0,1,456427
+909,600.0,6,5,1,1971,53.0,Uptown,Condo,Poor,No,Unfurnished,29.8,0,3,5.7,0,102214
+910,4771.0,2,2,2,2012,12.0,Downtown,Townhouse,Good,Yes,Semi-Furnished,29.4,4,3,8.7,1,1087354
+911,737.0,6,5,1,1977,47.0,City Center,Villa,Good,No,Furnished,26.5,1,3,6.9,1,352608
+912,4525.0,1,1,3,1982,42.0,Downtown,Condo,Good,Yes,Semi-Furnished,17.5,3,0,2.7,1,976081
+913,3418.0,1,1,1,1990,34.0,Waterfront,Townhouse,Excellent,Yes,Unfurnished,12.2,2,1,1.6,0,1210805
+914,3042.0,5,4,2,2016,8.0,Suburbs,Townhouse,Good,Yes,Furnished,11.2,1,1,4.8,1,590973
+915,2503.0,2,1,3,1997,27.0,Uptown,Bungalow,Good,No,Unfurnished,0.9,0,2,1.1,1,542675
+916,2037.0,3,3,3,2004,20.0,Suburbs,Bungalow,Excellent,No,Furnished,7.9,0,0,3.9,1,368463
+917,1254.0,6,5,2,1992,32.0,Downtown,Townhouse,Fair,No,Furnished,21.7,2,3,4.3,1,356959
+918,3868.0,5,5,1,2015,9.0,Uptown,Bungalow,Good,Yes,Furnished,18.3,4,3,4.4,1,808851
+919,2758.0,6,6,2,1984,40.0,Suburbs,Condo,Fair,Yes,Semi-Furnished,27.5,2,1,9.8,0,411833
+920,4165.0,6,6,1,1971,53.0,City Center,Apartment,Fair,Yes,Unfurnished,2.0,3,3,3.7,0,958041
+921,4735.0,3,2,1,2020,4.0,Rural,Condo,Excellent,Yes,Unfurnished,5.1,2,1,3.4,1,577984
+922,1040.0,2,1,3,1981,43.0,Downtown,Townhouse,Good,No,Unfurnished,23.8,0,1,2.2,0,199757
+923,769.0,1,1,2,2021,3.0,Suburbs,Townhouse,Good,No,Furnished,11.1,4,2,5.6,1,134866
+924,3960.0,4,3,3,2005,19.0,Downtown,Condo,Fair,No,Semi-Furnished,4.0,4,0,2.4,1,719995
+925,3908.0,6,6,2,1972,52.0,Downtown,Bungalow,Excellent,Yes,Furnished,29.9,5,1,6.5,0,1048244
+926,1005.0,4,3,2,1974,50.0,Uptown,Bungalow,Good,Yes,Unfurnished,23.7,2,1,2.4,0,217332
+927,1629.0,2,2,3,1972,52.0,Uptown,Townhouse,Good,Yes,Semi-Furnished,12.6,3,1,6.2,0,336417
+928,2579.0,4,3,2,2016,8.0,Rural,Villa,Good,Yes,Semi-Furnished,24.8,0,2,8.4,0,412079
+929,3645.0,6,5,2,1988,36.0,City Center,Bungalow,Excellent,Yes,Semi-Furnished,20.6,1,1,1.4,1,1127961
+930,3742.0,3,2,1,1971,53.0,Downtown,Condo,Good,No,Unfurnished,23.8,4,0,4.8,1,753462
+931,861.0,4,3,2,2013,11.0,Suburbs,Bungalow,Fair,No,Semi-Furnished,24.5,2,0,5.1,1,132229
+932,4220.0,2,1,2,2006,18.0,Waterfront,Condo,Good,Yes,Semi-Furnished,3.0,5,3,8.1,0,1247419
+933,1956.0,2,2,3,1986,38.0,Downtown,Townhouse,Good,Yes,Furnished,18.9,3,0,5.2,1,469099
+934,4567.0,3,2,3,1983,41.0,Downtown,Bungalow,Good,Yes,Furnished,0.7,3,3,6.1,0,1032502
+935,4695.0,4,3,2,1997,27.0,Rural,Condo,Fair,Yes,Semi-Furnished,1.8,0,0,8.1,1,433484
+936,2181.0,4,3,1,1996,28.0,City Center,Townhouse,Excellent,No,Semi-Furnished,27.2,4,3,6.0,1,731549
+937,1552.0,1,1,1,1979,45.0,Waterfront,Villa,Fair,Yes,Furnished,16.1,0,1,4.2,1,530938
+938,3009.0,5,5,3,1972,52.0,Uptown,Condo,Good,Yes,Furnished,22.2,5,2,1.8,1,644675
+939,1181.0,2,1,2,2005,19.0,Uptown,Villa,Good,Yes,Furnished,25.2,1,2,7.6,0,268410
+940,4432.0,1,1,2,2007,17.0,Suburbs,Villa,Excellent,No,Unfurnished,28.5,1,2,8.8,0,1149309
+941,2629.0,2,1,1,1994,30.0,Waterfront,Apartment,Excellent,Yes,Unfurnished,26.1,1,1,9.7,1,696451
+942,4516.0,1,1,1,1991,33.0,Uptown,Bungalow,Good,Yes,Furnished,14.8,3,2,9.3,0,770342
+943,3802.0,5,5,1,2017,7.0,Suburbs,Condo,Good,Yes,Semi-Furnished,10.4,4,0,8.2,0,620078
+944,1219.0,1,1,3,2008,16.0,City Center,Villa,Fair,No,Furnished,5.1,0,3,6.8,0,357273
+945,574.0,2,2,2,2016,8.0,Suburbs,Apartment,Excellent,No,Unfurnished,12.3,0,1,8.0,0,88607
+946,1793.0,4,4,3,1999,25.0,Uptown,Townhouse,Good,Yes,Semi-Furnished,11.3,5,2,4.9,1,512966
+947,2422.0,2,1,2,1990,34.0,Rural,Condo,Good,No,Unfurnished,17.0,1,0,6.4,1,228203
+948,4657.0,6,6,3,1999,25.0,Rural,Villa,Excellent,No,Semi-Furnished,20.1,4,0,4.1,0,984142
+949,819.0,3,2,2,1997,27.0,Rural,Bungalow,Excellent,No,Unfurnished,29.4,4,1,3.9,0,91450
+950,2649.0,3,3,1,2000,24.0,Uptown,Apartment,Good,No,Semi-Furnished,22.0,5,1,7.8,1,491762
+951,1952.0,6,6,1,2021,3.0,Rural,Villa,Good,No,Semi-Furnished,19.5,2,2,5.1,1,386285
+952,2055.0,3,2,1,1995,29.0,Waterfront,Bungalow,Good,Yes,Semi-Furnished,10.4,4,3,2.9,1,616824
+953,4707.0,3,3,3,2012,12.0,City Center,Villa,Good,No,Semi-Furnished,1.5,4,2,2.8,1,2145317
+954,3532.0,5,5,1,1991,33.0,Suburbs,Condo,Good,Yes,Unfurnished,9.0,0,2,8.7,1,566009
+955,960.0,4,4,2,1990,34.0,Suburbs,Condo,Excellent,No,Unfurnished,23.2,5,1,7.1,1,204695
+956,1386.0,4,4,3,1970,54.0,Uptown,Condo,Good,Yes,Semi-Furnished,6.6,4,2,5.9,1,366302
+957,4033.0,2,1,2,2006,18.0,Rural,Apartment,Poor,No,Semi-Furnished,21.5,4,2,4.6,0,223624
+958,4436.0,6,6,3,1982,42.0,Rural,Condo,Good,No,Unfurnished,17.6,0,3,4.9,1,487935
+959,1615.0,1,1,2,1990,34.0,Downtown,Bungalow,Good,Yes,Semi-Furnished,5.6,4,0,1.5,0,357992
+960,1575.0,2,1,2,2015,9.0,City Center,Villa,Good,No,Semi-Furnished,8.2,0,0,5.1,1,596989
+961,4376.0,2,1,3,1978,46.0,Waterfront,Townhouse,Fair,Yes,Semi-Furnished,15.1,2,3,8.2,1,1150576
+962,2424.0,2,2,3,1986,38.0,Suburbs,Bungalow,Fair,No,Furnished,12.8,3,0,4.5,1,302398
+963,1426.0,2,2,1,2016,8.0,Downtown,Bungalow,Good,Yes,Semi-Furnished,23.5,0,2,4.5,0,271997
+964,2781.0,4,3,1,1990,34.0,Downtown,Condo,Poor,Yes,Furnished,22.2,0,3,1.1,1,435288
+965,1555.0,1,1,2,2000,24.0,Uptown,Apartment,Excellent,No,Semi-Furnished,17.4,4,3,5.1,0,291234
+966,1041.0,2,1,2,2008,16.0,Suburbs,Villa,Excellent,Yes,Unfurnished,24.8,0,1,1.2,0,259984
+967,2661.0,4,4,2,1991,33.0,Uptown,Apartment,Fair,No,Furnished,17.1,5,0,6.1,0,435390
+968,2751.0,2,1,3,1981,43.0,Waterfront,Villa,Fair,Yes,Furnished,28.9,1,1,5.6,0,827455
+969,1552.0,3,2,3,1975,49.0,Downtown,Villa,Excellent,Yes,Semi-Furnished,6.9,1,2,8.6,1,613404
+970,3244.0,2,1,1,2022,2.0,Downtown,Apartment,Good,Yes,Semi-Furnished,21.6,2,3,6.2,1,593512
+971,4369.0,6,6,2,1985,39.0,City Center,Bungalow,Excellent,Yes,Furnished,11.4,0,2,3.9,1,1427675
+972,4981.0,6,6,1,1995,29.0,Waterfront,Villa,Good,Yes,Unfurnished,8.7,5,0,5.6,1,2368019
+973,4657.0,2,2,3,1974,50.0,Downtown,Apartment,Fair,Yes,Unfurnished,5.8,4,1,7.3,0,794370
+974,2060.0,5,5,3,1978,46.0,Waterfront,Villa,Good,Yes,Semi-Furnished,16.8,4,0,1.8,1,1048687
+975,,3,2,3,2015,,Suburbs,Townhouse,Good,Yes,Unfurnished,,3,2,,1,769052
+976,1664.0,1,1,1,2009,15.0,Rural,Bungalow,Good,No,Unfurnished,6.4,2,1,9.2,1,169211
+977,3222.0,2,1,3,1983,41.0,Downtown,Condo,Excellent,No,Semi-Furnished,29.7,5,0,3.7,1,835067
+978,2858.0,1,1,2,2013,11.0,City Center,Villa,Good,Yes,Unfurnished,24.2,5,2,6.6,1,935668
+979,970.0,3,3,1,2011,13.0,Suburbs,Townhouse,Good,No,Semi-Furnished,22.6,4,0,8.4,0,152711
+980,1916.0,2,2,3,1999,25.0,Waterfront,Condo,Poor,Yes,Furnished,23.9,3,3,5.6,0,391901
+981,1968.0,5,4,1,2021,3.0,Uptown,Condo,Fair,No,Semi-Furnished,29.1,4,1,7.5,1,381357
+982,1308.0,4,4,1,2021,3.0,Suburbs,Villa,Excellent,No,Furnished,17.4,3,1,3.8,0,446956
+983,671.0,5,5,3,1995,29.0,Downtown,Apartment,Fair,No,Furnished,7.0,1,1,3.8,1,208798
+984,4626.0,5,4,3,2022,2.0,Waterfront,Villa,Fair,Yes,Unfurnished,25.9,5,3,7.0,1,1787479
+985,4642.0,4,3,1,2014,10.0,Rural,Townhouse,Fair,No,Unfurnished,22.4,1,1,7.3,1,475106
+986,4725.0,4,4,1,1998,26.0,Suburbs,Condo,Good,Yes,Unfurnished,12.7,4,3,9.4,1,741443
+987,2899.0,6,5,3,1988,36.0,Downtown,Villa,Good,No,Semi-Furnished,14.5,2,1,3.0,0,1097356
+988,2145.0,4,4,2,2016,8.0,City Center,Apartment,Good,Yes,Unfurnished,12.6,0,0,5.2,1,550890
+989,557.0,2,1,1,1977,47.0,Uptown,Villa,Excellent,No,Furnished,27.9,2,0,3.3,1,113385
+990,1629.0,1,1,1,1992,32.0,Waterfront,Bungalow,Excellent,No,Unfurnished,10.6,2,0,1.7,1,478962
+991,1853.0,6,5,2,2022,2.0,Suburbs,Apartment,Excellent,No,Unfurnished,28.9,0,0,4.6,1,352775
+992,1267.0,6,6,3,2011,13.0,Suburbs,Townhouse,Good,Yes,Semi-Furnished,27.4,5,3,4.4,0,343890
+993,4395.0,1,1,3,2004,20.0,Rural,Condo,Fair,No,Semi-Furnished,19.1,1,2,3.4,1,383299
+994,1182.0,6,6,2,2000,24.0,Rural,Villa,Good,Yes,Furnished,17.6,1,2,3.7,0,317010
+995,3954.0,4,3,3,2022,2.0,City Center,Apartment,Excellent,No,Semi-Furnished,11.4,5,0,4.2,0,1040440
+996,2508.0,5,4,3,2004,20.0,Uptown,Bungalow,Poor,Yes,Unfurnished,1.0,0,2,9.9,0,367726
+997,3642.0,3,2,1,2001,23.0,City Center,Apartment,Poor,Yes,Semi-Furnished,4.3,3,2,8.0,0,599523
+998,2290.0,4,3,1,1974,50.0,Downtown,Bungalow,Fair,Yes,Furnished,22.7,2,1,1.6,0,421015
+999,1977.0,5,5,1,1985,39.0,Downtown,Townhouse,Poor,Yes,Unfurnished,14.4,4,3,8.9,1,370338
+1000,1385.0,5,5,2,1986,38.0,City Center,Condo,Good,Yes,Furnished,4.9,1,0,6.7,1,507529
+1001,4406.0,6,6,3,2001,23.0,Uptown,Townhouse,Poor,Yes,Semi-Furnished,8.3,5,2,9.0,0,743756
+1002,4992.0,2,1,3,2007,17.0,City Center,Villa,Excellent,Yes,Semi-Furnished,28.5,4,2,4.1,0,2270822
+1003,2038.0,2,1,1,2001,23.0,Uptown,Apartment,Good,No,Furnished,11.3,0,0,5.2,1,351862
+1004,2573.0,6,6,1,2021,3.0,Uptown,Bungalow,Excellent,No,Unfurnished,27.3,4,1,9.1,0,629048
+1005,812.0,6,5,2,1989,35.0,Waterfront,Bungalow,Excellent,Yes,Semi-Furnished,9.5,4,0,3.5,0,466691
+1006,1310.0,1,1,3,2017,7.0,Uptown,Apartment,Excellent,Yes,Semi-Furnished,16.5,2,1,9.2,1,280860
+1007,2735.0,1,1,2,1971,53.0,Rural,Apartment,Good,Yes,Unfurnished,1.1,0,2,8.5,1,248589
+1008,3357.0,3,2,3,1989,35.0,Uptown,Villa,Fair,Yes,Semi-Furnished,15.9,4,3,9.8,0,895199
+1009,3263.0,3,3,2,2016,8.0,Uptown,Townhouse,Good,No,Furnished,19.3,1,1,3.9,1,797581
+1010,2532.0,3,3,1,1987,37.0,Uptown,Bungalow,Excellent,No,Semi-Furnished,7.4,0,1,3.1,1,614180
+1011,2007.0,3,2,2,1970,54.0,Downtown,Villa,Fair,Yes,Semi-Furnished,17.6,1,0,4.0,0,545144
+1012,3070.0,5,5,2,1998,26.0,Rural,Townhouse,Good,Yes,Unfurnished,19.6,5,2,9.6,1,399761
+1013,2394.0,5,5,1,1998,26.0,Rural,Villa,Good,Yes,Furnished,20.8,5,3,4.0,1,473873
+1014,3205.0,1,1,3,1988,36.0,City Center,Bungalow,Good,No,Unfurnished,23.4,3,0,6.1,0,716788
+1015,1096.0,2,1,3,2013,11.0,Waterfront,Apartment,Good,No,Semi-Furnished,9.7,5,0,4.6,0,287547
+1016,2647.0,6,5,1,2009,15.0,Uptown,Apartment,Good,Yes,Semi-Furnished,17.2,4,3,4.6,0,586383
+1017,1115.0,2,2,2,1975,49.0,Suburbs,Townhouse,Poor,Yes,Unfurnished,29.5,0,2,2.7,1,115700
+1018,1447.0,4,3,2,2013,11.0,Waterfront,Condo,Good,No,Unfurnished,27.0,5,3,5.8,0,398515
+1019,4873.0,5,4,2,2008,16.0,Waterfront,Townhouse,Good,No,Unfurnished,28.6,1,0,8.6,1,1436797
+1020,4264.0,3,2,3,2019,5.0,Rural,Condo,Fair,Yes,Furnished,11.9,4,0,1.4,0,406711
+1021,2513.0,3,2,2,2015,9.0,Waterfront,Villa,Fair,Yes,Semi-Furnished,23.7,5,1,9.0,1,941274
+1022,4197.0,4,3,3,1977,47.0,Uptown,Villa,Excellent,Yes,Unfurnished,18.8,2,3,7.0,1,1630257
+1023,990.0,2,2,2,1993,31.0,Uptown,Bungalow,Excellent,Yes,Semi-Furnished,2.9,1,3,6.6,1,241477
+1024,4850.0,3,2,1,1989,35.0,Downtown,Condo,Excellent,Yes,Furnished,24.8,1,3,6.6,1,1253460
+1025,2928.0,2,1,1,1983,41.0,Uptown,Bungalow,Good,Yes,Furnished,20.5,3,0,3.7,1,550795
+1026,1041.0,6,6,3,1974,50.0,Uptown,Apartment,Good,Yes,Furnished,6.4,2,2,4.7,1,335328
+1027,1787.0,4,3,3,2010,14.0,Rural,Condo,Excellent,Yes,Furnished,2.9,3,0,8.2,0,289854
+1028,2133.0,2,1,1,2009,15.0,Uptown,Townhouse,Poor,No,Semi-Furnished,25.2,5,1,3.8,1,328044
+1029,3426.0,6,6,1,2003,21.0,Downtown,Apartment,Good,Yes,Furnished,2.8,2,0,5.2,1,861638
+1030,1852.0,2,1,2,1985,39.0,Suburbs,Apartment,Excellent,Yes,Furnished,3.2,1,0,1.2,0,307548
+1031,4876.0,2,2,1,2014,10.0,Rural,Townhouse,Good,Yes,Unfurnished,13.1,3,0,7.6,0,569794
+1032,1798.0,3,2,3,1976,48.0,Suburbs,Apartment,Good,Yes,Furnished,4.5,4,1,4.8,1,289222
+1033,4467.0,1,1,1,1985,39.0,Rural,Condo,Excellent,No,Unfurnished,27.5,2,3,5.7,1,501601
+1034,4923.0,5,5,3,1976,48.0,City Center,Bungalow,Good,Yes,Furnished,14.4,1,2,2.0,1,1233895
+1035,2758.0,2,1,3,1996,28.0,Waterfront,Apartment,Fair,Yes,Furnished,17.3,0,2,9.9,0,542740
+1036,2573.0,2,2,2,1983,41.0,City Center,Condo,Good,No,Unfurnished,27.9,2,1,3.7,0,533944
+1037,1201.0,2,2,2,1983,41.0,Uptown,Villa,Good,Yes,Furnished,16.1,2,3,6.7,1,368110
+1038,2419.0,1,1,2,2013,11.0,Suburbs,Condo,Good,No,Semi-Furnished,10.9,5,3,6.2,0,352128
+1039,2960.0,6,5,2,2002,22.0,Uptown,Bungalow,Excellent,Yes,Semi-Furnished,24.0,4,1,8.1,0,799082
+1040,4762.0,4,4,1,2002,22.0,Waterfront,Condo,Excellent,Yes,Furnished,13.6,5,0,3.6,1,1661251
+1041,4764.0,3,2,2,2013,11.0,Rural,Townhouse,Good,Yes,Semi-Furnished,9.9,2,3,7.8,1,561829
+1042,4824.0,1,1,1,1989,35.0,Waterfront,Bungalow,Excellent,Yes,Unfurnished,21.8,2,2,4.4,1,1366346
+1043,866.0,6,6,2,2022,2.0,Downtown,Villa,Excellent,No,Furnished,24.1,4,1,4.7,1,561551
+1044,1027.0,2,1,2,2016,8.0,Waterfront,Townhouse,Fair,No,Furnished,23.9,4,2,7.1,0,216242
+1045,4218.0,6,5,3,2005,19.0,Downtown,Condo,Poor,Yes,Unfurnished,29.3,3,0,8.1,0,699109
+1046,4109.0,1,1,1,1976,48.0,Waterfront,Bungalow,Fair,Yes,Unfurnished,23.7,1,1,7.0,0,856498
+1047,4435.0,1,1,3,2001,23.0,Downtown,Villa,Fair,No,Unfurnished,23.2,1,2,9.1,1,1128071
+1048,2653.0,1,1,2,2017,7.0,Suburbs,Townhouse,Excellent,No,Furnished,25.8,3,2,3.6,1,497620
+1049,2408.0,4,4,1,1972,52.0,Uptown,Villa,Poor,Yes,Unfurnished,0.5,1,0,9.1,0,572994
+1050,3512.0,5,5,2,2008,16.0,Uptown,Condo,Excellent,Yes,Unfurnished,11.2,2,1,2.2,1,994401
+1051,4728.0,3,3,3,1998,26.0,City Center,Villa,Poor,Yes,Semi-Furnished,22.3,3,3,6.9,0,1226469
+1052,3522.0,4,4,1,1993,31.0,Uptown,Apartment,Poor,No,Semi-Furnished,18.2,3,3,5.9,1,457091
+1053,3983.0,4,4,3,1991,33.0,Rural,Townhouse,Fair,Yes,Furnished,5.7,1,2,5.5,1,462006
+1054,3220.0,5,5,2,1975,49.0,Waterfront,Villa,Poor,Yes,Semi-Furnished,9.5,0,0,3.8,0,924752
+1055,2270.0,4,3,2,2017,7.0,City Center,Condo,Good,No,Semi-Furnished,10.4,1,2,5.5,0,559170
+1056,4613.0,1,1,2,1993,31.0,Rural,Condo,Good,Yes,Unfurnished,17.3,5,0,2.5,0,509168
+1057,2277.0,1,1,1,2009,15.0,Rural,Villa,Good,Yes,Unfurnished,25.0,0,3,4.3,0,319026
+1058,4712.0,6,5,3,1992,32.0,Downtown,Condo,Good,Yes,Semi-Furnished,28.0,3,2,1.9,0,1161408
+1059,1297.0,2,2,3,2007,17.0,Uptown,Bungalow,Excellent,Yes,Semi-Furnished,22.6,0,2,6.1,1,283724
+1060,3715.0,4,3,2,1979,45.0,Suburbs,Bungalow,Good,Yes,Semi-Furnished,25.4,2,0,1.9,0,605721
+1061,4288.0,2,2,3,1985,39.0,Suburbs,Bungalow,Poor,Yes,Furnished,14.4,4,1,2.4,1,447990
+1062,3476.0,3,2,1,1980,44.0,City Center,Apartment,Excellent,Yes,Furnished,12.0,0,0,1.8,0,965041
+1063,4237.0,1,1,2,2001,23.0,Suburbs,Villa,Fair,Yes,Furnished,12.1,5,1,4.4,0,800561
+1064,2211.0,6,6,2,2014,10.0,Waterfront,Apartment,Poor,No,Semi-Furnished,18.7,4,3,8.6,0,449337
+1065,1252.0,3,3,2,1975,49.0,Suburbs,Condo,Poor,No,Semi-Furnished,4.2,2,2,9.2,1,134907
+1066,2969.0,6,6,1,1993,31.0,City Center,Apartment,Poor,Yes,Furnished,17.6,5,2,1.6,1,593203
+1067,4469.0,5,4,2,2002,22.0,Suburbs,Condo,Good,Yes,Furnished,20.1,4,0,6.7,1,756007
+1068,1892.0,1,1,2,2022,2.0,Waterfront,Condo,Poor,Yes,Semi-Furnished,13.4,2,0,7.2,1,362301
+1069,3105.0,3,2,2,2020,4.0,Downtown,Townhouse,Fair,Yes,Unfurnished,28.6,4,3,5.8,1,600388
+1070,1177.0,5,4,2,1981,43.0,City Center,Bungalow,Excellent,Yes,Furnished,18.4,4,3,7.0,1,467276
+1071,605.0,3,2,3,1996,28.0,Downtown,Condo,Good,No,Semi-Furnished,7.0,1,1,3.1,0,182048
+1072,3787.0,6,6,2,2007,17.0,Downtown,Townhouse,Fair,Yes,Semi-Furnished,14.6,5,3,5.4,1,937324
+1073,2446.0,5,5,1,1987,37.0,Downtown,Bungalow,Excellent,Yes,Unfurnished,20.4,5,3,4.5,1,709475
+1074,1595.0,5,5,2,2014,10.0,Rural,Condo,Good,Yes,Semi-Furnished,10.0,0,3,1.8,1,233011
+1075,2282.0,1,1,2,2008,16.0,Uptown,Condo,Good,No,Semi-Furnished,2.8,5,3,6.6,0,477987
+1076,3757.0,2,2,3,1982,42.0,Rural,Apartment,Excellent,Yes,Furnished,17.7,5,1,5.5,1,449251
+1077,2497.0,6,5,2,2022,2.0,Uptown,Apartment,Good,No,Furnished,28.5,4,3,3.5,0,526999
+1078,2061.0,6,6,3,2009,15.0,Downtown,Bungalow,Fair,Yes,Unfurnished,14.8,3,1,5.3,0,490707
+1079,4506.0,5,5,1,1999,25.0,City Center,Condo,Good,No,Unfurnished,27.2,1,0,8.0,1,1179105
+1080,2175.0,5,4,3,2022,2.0,Uptown,Villa,Excellent,No,Semi-Furnished,25.1,0,2,8.2,1,899819
+1081,1622.0,1,1,2,2018,6.0,Waterfront,Apartment,Excellent,Yes,Furnished,4.8,1,0,6.8,1,461302
+1082,4481.0,2,2,1,2010,14.0,Waterfront,Bungalow,Good,Yes,Unfurnished,21.4,0,3,5.2,1,1064369
+1083,1801.0,6,6,2,2021,3.0,Suburbs,Condo,Poor,Yes,Unfurnished,13.3,2,2,6.2,0,278105
+1084,1443.0,4,3,3,1982,42.0,Uptown,Condo,Excellent,Yes,Unfurnished,7.9,4,3,4.5,0,428598
+1085,1445.0,4,4,1,2003,21.0,City Center,Villa,Good,No,Semi-Furnished,20.8,5,3,2.1,1,628238
+1086,1100.0,2,2,1,2005,19.0,Rural,Bungalow,Excellent,No,Furnished,22.4,5,0,4.5,0,128998
+1087,3200.0,3,3,3,1999,25.0,Downtown,Condo,Good,No,Unfurnished,5.8,3,3,5.8,1,706871
+1088,1917.0,1,1,3,1994,30.0,Suburbs,Apartment,Fair,No,Furnished,27.5,1,0,6.4,0,173937
+1089,2024.0,2,2,1,1971,53.0,Waterfront,Villa,Fair,Yes,Unfurnished,22.7,1,3,9.4,1,641509
+1090,4266.0,4,4,1,2005,19.0,Rural,Bungalow,Excellent,Yes,Unfurnished,28.0,1,1,8.0,1,488576
+1091,750.0,5,4,3,1987,37.0,Rural,Villa,Good,No,Furnished,9.9,5,2,2.4,0,197198
+1092,2044.0,4,3,2,1974,50.0,Downtown,Apartment,Excellent,Yes,Furnished,28.2,1,0,2.6,1,461271
+1093,578.0,5,4,1,1988,36.0,Uptown,Bungalow,Good,No,Furnished,11.4,4,0,1.9,1,201264
+1094,3623.0,1,1,3,2011,13.0,Waterfront,Villa,Good,Yes,Semi-Furnished,2.1,0,2,7.6,1,1519202
+1095,1397.0,5,4,2,1987,37.0,City Center,Townhouse,Excellent,Yes,Unfurnished,23.0,5,0,7.4,1,547378
+1096,725.0,2,2,1,2001,23.0,Rural,Apartment,Good,No,Semi-Furnished,21.3,4,2,9.9,0,52867
+1097,1709.0,5,4,1,1990,34.0,Downtown,Apartment,Good,Yes,Furnished,18.1,2,1,5.7,1,410252
+1098,2678.0,3,3,3,1979,45.0,City Center,Apartment,Poor,No,Unfurnished,15.0,4,3,8.4,0,414502
+1099,3179.0,2,1,2,2006,18.0,Uptown,Townhouse,Poor,No,Semi-Furnished,1.4,4,1,6.2,0,532483
+1100,3385.0,1,1,1,2018,6.0,Waterfront,Townhouse,Excellent,No,Unfurnished,18.9,2,3,8.9,1,1049843
+1101,3306.0,2,2,2,1991,33.0,Uptown,Condo,Fair,No,Semi-Furnished,12.8,4,2,7.5,1,576208
+1102,1203.0,3,2,2,1982,42.0,Rural,Villa,Good,Yes,Furnished,17.0,0,1,6.8,0,188064
+1103,3044.0,1,1,1,1986,38.0,City Center,Condo,Good,No,Semi-Furnished,13.2,5,3,6.1,1,684532
+1104,2870.0,4,4,2,1978,46.0,City Center,Villa,Fair,Yes,Unfurnished,29.0,3,2,7.5,1,947099
+1105,3781.0,3,2,1,1993,31.0,City Center,Townhouse,Poor,Yes,Unfurnished,18.3,2,3,4.8,0,699640
+1106,828.0,1,1,2,2013,11.0,Rural,Townhouse,Poor,No,Unfurnished,22.6,5,0,1.9,0,61950
+1107,4728.0,5,4,1,1983,41.0,Rural,Condo,Good,Yes,Unfurnished,28.1,1,0,1.4,1,530665
+1108,620.0,2,1,3,2015,9.0,Uptown,Bungalow,Good,Yes,Furnished,18.0,0,2,5.3,0,120752
+1109,1464.0,1,1,1,1977,47.0,Suburbs,Condo,Fair,Yes,Semi-Furnished,0.9,3,3,6.4,0,180353
+1110,4724.0,2,1,1,2006,18.0,Uptown,Villa,Good,Yes,Furnished,1.5,0,0,1.7,1,1535982
+1111,4175.0,5,4,1,1988,36.0,Waterfront,Condo,Good,No,Furnished,21.2,0,1,3.6,0,1072151
+1112,2576.0,1,1,2,1997,27.0,Downtown,Apartment,Good,Yes,Furnished,8.7,1,3,3.9,1,514818
+1113,832.0,4,4,3,2015,9.0,City Center,Villa,Good,No,Unfurnished,17.6,3,3,6.1,1,401362
+1114,3868.0,3,2,2,2010,14.0,Suburbs,Villa,Excellent,No,Unfurnished,6.5,0,0,3.5,1,1082964
+1115,1816.0,1,1,2,1999,25.0,Downtown,Bungalow,Excellent,No,Unfurnished,8.5,1,0,1.9,1,457405
+1116,1696.0,5,4,1,1976,48.0,Suburbs,Townhouse,Poor,Yes,Semi-Furnished,15.4,2,2,2.5,1,226854
+1117,3670.0,1,1,2,1995,29.0,Uptown,Villa,Excellent,No,Unfurnished,29.3,1,3,2.6,0,1186817
+1118,1929.0,2,2,1,2009,15.0,Rural,Townhouse,Good,Yes,Semi-Furnished,18.7,4,1,8.6,0,204438
+1119,855.0,6,6,3,2015,9.0,City Center,Condo,Excellent,No,Unfurnished,28.1,5,0,3.6,1,418650
+1120,4734.0,1,1,2,2015,9.0,Uptown,Apartment,Excellent,Yes,Unfurnished,28.8,1,3,7.4,0,888139
+1121,,4,4,2,1980,,Downtown,Bungalow,Excellent,No,Furnished,,1,0,,0,520038
+1122,4397.0,1,1,2,1983,41.0,Downtown,Townhouse,Excellent,No,Furnished,9.7,1,2,9.8,1,1054186
+1123,528.0,3,3,1,1990,34.0,Downtown,Villa,Fair,Yes,Furnished,23.2,0,3,3.5,1,188711
+1124,1513.0,1,1,1,1977,47.0,Downtown,Townhouse,Good,Yes,Semi-Furnished,26.1,3,3,2.4,0,290922
+1125,3202.0,6,5,2,1972,52.0,Downtown,Villa,Poor,No,Semi-Furnished,15.8,1,2,1.5,0,771853
+1126,1327.0,2,2,2,1997,27.0,Suburbs,Townhouse,Good,Yes,Unfurnished,29.8,1,1,3.2,1,205424
+1127,4946.0,1,1,3,1998,26.0,Uptown,Villa,Good,No,Semi-Furnished,0.8,4,0,7.2,1,1477879
+1128,2524.0,4,3,3,1992,32.0,City Center,Condo,Good,Yes,Unfurnished,9.3,4,2,1.8,0,721750
+1129,798.0,5,4,3,1987,37.0,Rural,Villa,Good,Yes,Semi-Furnished,18.9,2,3,3.2,0,187453
+1130,2365.0,1,1,3,2004,20.0,Rural,Villa,Fair,No,Semi-Furnished,14.3,2,2,8.7,1,284138
+1131,4516.0,1,1,3,1982,42.0,Uptown,Apartment,Good,No,Semi-Furnished,3.9,4,3,6.2,1,844998
+1132,2611.0,3,2,1,1981,43.0,Uptown,Villa,Good,No,Furnished,11.3,3,2,1.6,1,769083
+1133,1254.0,4,3,3,2016,8.0,Rural,Apartment,Fair,Yes,Semi-Furnished,1.3,2,1,1.4,0,141186
+1134,1269.0,6,6,3,2019,5.0,Rural,Bungalow,Poor,No,Furnished,19.5,5,3,1.6,1,145362
+1135,4235.0,5,5,2,1974,50.0,Suburbs,Apartment,Fair,Yes,Furnished,26.8,5,2,9.5,1,469023
+1136,1738.0,2,2,1,2008,16.0,Waterfront,Condo,Good,No,Semi-Furnished,26.6,3,1,8.6,0,386748
+1137,2713.0,1,1,3,1980,44.0,City Center,Apartment,Fair,No,Unfurnished,21.1,4,1,8.6,0,411164
+1138,2406.0,6,5,3,1980,44.0,Downtown,Bungalow,Good,Yes,Unfurnished,14.2,2,0,9.3,0,544209
+1139,2064.0,5,5,3,2016,8.0,Waterfront,Condo,Good,Yes,Unfurnished,15.6,1,3,5.5,1,732256
+1140,1718.0,2,1,2,2011,13.0,Uptown,Townhouse,Excellent,Yes,Semi-Furnished,4.5,4,0,3.2,1,537754
+1141,1857.0,6,5,2,2016,8.0,Rural,Townhouse,Good,No,Unfurnished,10.6,2,1,4.6,1,287423
+1142,4339.0,4,4,2,2000,24.0,Waterfront,Apartment,Excellent,Yes,Furnished,6.0,3,0,7.5,1,1408263
+1143,1960.0,4,4,3,2000,24.0,City Center,Apartment,Good,No,Unfurnished,24.7,5,0,8.9,1,450732
+1144,4485.0,5,5,2,1982,42.0,Uptown,Bungalow,Fair,Yes,Semi-Furnished,27.5,3,2,4.9,1,782907
+1145,1916.0,2,2,3,1983,41.0,Downtown,Bungalow,Excellent,No,Unfurnished,16.3,2,0,5.8,0,411054
+1146,3353.0,4,4,1,2018,6.0,Downtown,Villa,Excellent,No,Furnished,22.0,3,1,9.4,0,1332279
+1147,1928.0,5,5,3,2014,10.0,City Center,Bungalow,Excellent,Yes,Semi-Furnished,4.1,2,0,2.0,1,782698
+1148,4878.0,4,3,2,2011,13.0,City Center,Villa,Poor,Yes,Unfurnished,18.5,2,3,8.8,0,1435310
+1149,4974.0,4,3,1,1994,30.0,Rural,Condo,Good,Yes,Semi-Furnished,21.2,3,2,2.4,1,509023
+1150,4793.0,6,5,3,2002,22.0,Downtown,Apartment,Good,No,Semi-Furnished,13.9,0,1,5.4,0,1146917
+1151,3562.0,6,5,1,2002,22.0,Uptown,Condo,Fair,No,Semi-Furnished,7.7,1,0,3.0,0,726960
+1152,3571.0,4,4,1,1984,40.0,Waterfront,Bungalow,Fair,Yes,Unfurnished,26.4,4,3,6.4,1,898242
+1153,1055.0,3,3,1,1985,39.0,Uptown,Condo,Good,No,Semi-Furnished,22.4,5,1,6.0,1,226858
+1154,855.0,6,5,3,2013,11.0,Suburbs,Condo,Good,Yes,Unfurnished,27.0,1,0,4.4,1,208811
+1155,2063.0,2,1,2,2007,17.0,Suburbs,Condo,Fair,Yes,Furnished,24.6,4,2,8.8,1,260358
+1156,4000.0,5,4,3,1975,49.0,City Center,Bungalow,Good,No,Unfurnished,29.7,4,0,6.9,0,914707
+1157,1540.0,5,5,2,2013,11.0,Rural,Condo,Excellent,Yes,Furnished,6.2,5,1,7.5,0,280243
+1158,3186.0,2,2,3,1994,30.0,Suburbs,Villa,Fair,Yes,Unfurnished,3.1,1,1,2.4,1,637380
+1159,4974.0,2,2,3,1984,40.0,Downtown,Bungalow,Good,Yes,Semi-Furnished,10.4,5,1,8.9,0,973543
+1160,3053.0,2,1,3,1973,51.0,Uptown,Condo,Good,Yes,Unfurnished,4.3,2,3,2.5,0,658573
+1161,2279.0,2,1,2,1973,51.0,Uptown,Bungalow,Good,Yes,Semi-Furnished,15.9,5,0,3.0,1,448719
+1162,575.0,1,1,3,1999,25.0,City Center,Townhouse,Excellent,Yes,Furnished,19.2,3,0,2.2,0,189934
+1163,4826.0,5,5,1,2003,21.0,Waterfront,Villa,Excellent,No,Unfurnished,17.6,0,0,5.0,1,2369256
+1164,3819.0,1,1,3,1996,28.0,City Center,Condo,Fair,Yes,Semi-Furnished,8.1,0,2,9.0,1,696106
+1165,2849.0,4,3,1,2000,24.0,Waterfront,Townhouse,Excellent,Yes,Furnished,27.3,0,3,3.3,1,1144517
+1166,3273.0,4,4,2,2001,23.0,City Center,Townhouse,Good,Yes,Furnished,1.1,1,3,4.4,1,1081856
+1167,2762.0,5,4,2,2013,11.0,City Center,Bungalow,Good,Yes,Unfurnished,10.8,1,2,8.6,0,744690
+1168,3729.0,4,4,3,2008,16.0,City Center,Townhouse,Excellent,No,Furnished,21.7,2,3,6.6,1,1299260
+1169,2616.0,2,2,3,2021,3.0,Waterfront,Villa,Poor,No,Semi-Furnished,23.1,0,2,7.8,0,738418
+1170,892.0,1,1,3,1978,46.0,Waterfront,Villa,Excellent,Yes,Furnished,12.8,2,1,2.9,0,423715
+1171,1608.0,2,1,1,2010,14.0,City Center,Apartment,Good,No,Furnished,1.0,0,1,7.4,1,374983
+1172,4862.0,4,3,2,1977,47.0,Suburbs,Villa,Good,Yes,Semi-Furnished,18.7,1,3,3.0,0,1194874
+1173,1110.0,6,6,1,1983,41.0,Rural,Townhouse,Excellent,Yes,Furnished,2.4,3,1,9.9,1,251624
+1174,3275.0,1,1,1,2002,22.0,Rural,Villa,Excellent,Yes,Furnished,3.7,3,1,6.0,1,626357
+1175,4498.0,2,1,3,1992,32.0,Rural,Bungalow,Fair,Yes,Furnished,19.7,3,1,7.3,1,387161
+1176,1172.0,5,5,3,1990,34.0,Waterfront,Apartment,Poor,Yes,Furnished,9.7,5,0,2.1,1,373671
+1177,4177.0,2,2,1,1981,43.0,Waterfront,Townhouse,Excellent,No,Semi-Furnished,10.8,3,1,3.3,0,1434004
+1178,530.0,6,5,1,1971,53.0,Suburbs,Apartment,Good,Yes,Furnished,14.9,4,0,2.3,0,152346
+1179,,4,4,3,1982,,Rural,Townhouse,Fair,No,Semi-Furnished,,0,2,,0,175643
+1180,4571.0,1,1,3,1973,51.0,Rural,Bungalow,Fair,Yes,Furnished,29.0,3,2,3.6,0,373523
+1181,1116.0,5,5,1,1989,35.0,City Center,Apartment,Good,Yes,Furnished,12.8,4,2,7.6,0,333498
+1182,3286.0,1,1,3,2019,5.0,Waterfront,Condo,Good,No,Furnished,8.3,4,2,2.0,0,863433
+1183,1370.0,5,4,3,2020,4.0,Rural,Townhouse,Good,Yes,Furnished,9.4,4,2,7.8,1,236022
+1184,4696.0,1,1,1,2017,7.0,Uptown,Condo,Fair,Yes,Semi-Furnished,8.4,2,1,1.4,1,869901
+1185,4104.0,4,4,1,1983,41.0,Suburbs,Apartment,Fair,No,Semi-Furnished,16.2,2,1,2.8,1,497891
+1186,1912.0,5,5,2,1999,25.0,Uptown,Condo,Excellent,No,Semi-Furnished,18.4,4,1,8.1,1,539041
+1187,3239.0,3,2,1,1998,26.0,Uptown,Condo,Good,No,Unfurnished,14.9,5,2,7.7,1,699053
+1188,1440.0,1,1,3,1977,47.0,Suburbs,Apartment,Poor,No,Furnished,12.5,3,2,5.3,1,126787
+1189,840.0,1,1,1,1981,43.0,Uptown,Bungalow,Fair,No,Furnished,6.7,0,0,1.4,1,119843
+1190,3408.0,2,1,1,2010,14.0,Rural,Condo,Poor,No,Semi-Furnished,14.7,5,3,6.5,0,256887
+1191,4633.0,5,5,1,2007,17.0,Waterfront,Condo,Fair,Yes,Unfurnished,10.6,1,1,4.7,1,1275775
+1192,1159.0,6,5,2,1995,29.0,Suburbs,Bungalow,Good,Yes,Furnished,16.5,2,3,3.8,1,260654
+1193,2533.0,3,2,2,2019,5.0,City Center,Condo,Good,Yes,Semi-Furnished,20.4,3,2,6.8,0,646510
+1194,2060.0,4,3,3,1971,53.0,Uptown,Condo,Good,Yes,Furnished,19.2,3,2,4.9,0,418489
+1195,3957.0,2,2,2,2009,15.0,Suburbs,Condo,Excellent,No,Furnished,14.1,1,2,1.8,0,699734
+1196,2156.0,3,3,1,1983,41.0,Downtown,Villa,Good,No,Semi-Furnished,16.9,1,3,9.2,1,655234
+1197,3475.0,5,4,2,1975,49.0,Downtown,Bungalow,Fair,Yes,Semi-Furnished,8.9,3,0,8.0,1,672908
+1198,1549.0,3,3,1,2011,13.0,Waterfront,Condo,Excellent,Yes,Furnished,1.2,1,2,1.5,0,641420
+1199,953.0,1,1,2,2009,15.0,Rural,Bungalow,Fair,No,Furnished,18.9,3,0,5.7,0,64824
+1200,2204.0,1,1,2,2000,24.0,Waterfront,Townhouse,Good,Yes,Semi-Furnished,8.0,5,0,1.8,1,715077

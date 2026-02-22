@@ -1,0 +1,4 @@
+Model,RMSE ($),MAE ($),R²,MAPE (%)
+Linear Regression,"178,365","125,456",0.8041,31.18
+Ridge Regression,"174,802","120,839",0.8119,29.99
+Lasso Regression,"174,978","120,567",0.8115,29.83
